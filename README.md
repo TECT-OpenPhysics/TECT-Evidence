@@ -17,6 +17,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Observation sources](observations/README.md) | What was accessible for six proposed experiments and a separate optical network |
 | [Wisconsin clock gradient](domains/spacetime/EV-ST-010/README.md) | Published data reduction, a weak-field reference and a limit on identifying a physical clock |
 | [Internal exchange clock](domains/spacetime/EV-ST-011/README.md) | A directed tick, elapsed model time from two ordered readings and a period that changes with energy |
+| [Two separated clocks](domains/spacetime/EV-ST-012/README.md) | How synchronized instruments can separate and why the next tick requires its own calculation |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -34,6 +35,8 @@ The first script prints exact results. The second compares them with [the expect
 For the [Wisconsin data check](domains/spacetime/EV-ST-010/README.md#reproduce-the-data-check), add `--data DATA` to the verifier with the four cited CSVs in DATA. Without them the measurement reduction is skipped.
 
 For [the internal clock](domains/spacetime/EV-ST-011/README.md), `python -B checks/period.py` prints [rational interval bounds](checks/period.json) under stated coefficient assumptions. The verifier checks this output without experimental data. It does not verify that a physical system realizes these assumptions.
+
+For [the two-site comparison](domains/spacetime/EV-ST-012/README.md), `python -B checks/sites.py` prints the [symbolic tests](checks/sites.json). They include a counterexample to a point-energy rule. The sign of the full return sensitivity is outside this public check.
 
 ## Scope
 

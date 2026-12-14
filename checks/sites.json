@@ -1,0 +1,22 @@
+{
+  "carrier_gap": "2*k**2*(8*Y*k**2 + Z)",
+  "checks": [
+    "opposite signs have equal point charge",
+    "normalization has a nonzero averaged derivative for nonzero h",
+    "carrier gap",
+    "cubic sine control",
+    "derivative density power 1",
+    "direct operator power 1",
+    "derivative density power 3",
+    "direct operator power 3",
+    "clock form on the reference",
+    "site subtraction",
+    "first-return coefficient",
+    "reciprocal coefficient",
+    "even term cancels"
+  ],
+  "conditional": true,
+  "cubic_sine_gap": "-24*Y*k**4",
+  "elapsed_split": "-2*r/f",
+  "frequency_split": "2*r/(T**2*f)"
+}

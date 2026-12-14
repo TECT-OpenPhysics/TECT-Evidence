@@ -36,3 +36,6 @@ else:
 if run("period.py") != json.loads((base/"period.json").read_bytes()):
     raise SystemExit("Period certificate differs from period.json")
 print("PASS: EV-ST-011 period coefficient bounds match period.json")
+if run("sites.py") != json.loads((base/"sites.json").read_bytes()):
+    raise SystemExit("Site algebra differs from sites.json")
+print("PASS: EV-ST-012 site identities match sites.json")

@@ -15,6 +15,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-009 | Distinct directions at matched energy | E1 | [Selected proof](spacetime/EV-ST-009/README.md) |
 | EV-ST-010 | Wisconsin clock gradient and identification | E1 | [Processed data and conditional proof](spacetime/EV-ST-010/README.md) |
 | EV-ST-011 | A clock from two exchange readings | E1 | [Conditional proof and interval checks](spacetime/EV-ST-011/README.md) |
+| EV-ST-012 | Two synchronized sites | E1 | [Initial rate, density control and conditional return](spacetime/EV-ST-012/README.md) |
 
 ## Source editions and replay
 
@@ -33,6 +34,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-009 | The norm and bilinear mean are 11/2 and 7/2. The pairings have opposite imaginary terms of magnitude 7 d³/4 for positive d. The full flow, minimum selection and short-time error bounds are outside this check. |
 | EV-ST-010 | [Clock and rate note, 2026-12-14](spacetime/EV-ST-010/README.md). Run `python -B checks/verify.py --data DATA` on the cited Zenodo v1 files. Expect a mean of −12.362409, reference −10.907308 per vertical cm in units of 10⁻¹⁹ and opposite normalized model slopes ±8/5. Compare [expected outputs](../checks/ev-st-010.json). |
 | EV-ST-011 | [Exchange clock, 2026-12-14](spacetime/EV-ST-011/README.md). Run `python -B checks/period.py` for [expected intervals](../checks/period.json) and `python -B checks/verify.py` for comparison. Expect 12 < T < 14 and −220 < dT/dh < −120 in the stated band. The calculation assumes the reduced model and coefficient bounds. No physical time conversion is tested. |
+| EV-ST-012 | [Two clocks, 2026-12-14](spacetime/EV-ST-012/README.md). Run `python -B checks/sites.py` and `python -B checks/verify.py`. Expect the cubic-sine gap −24 Y k⁴ and the conditional event coefficient −2 r / f in [sites.json](../checks/sites.json). The dynamical input r is outside this excerpt. |
 
 ## Reserved domain codes
 

@@ -13,10 +13,11 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-007 | Observation and source audit | E0 | [Source guide](../observations/README.md) |
 | EV-ST-008 | Distinct tangent lines at fixed charge | E1 | [Directional test](spacetime/EV-ST-009/README.md#a-directional-test-with-an-explicit-hypothesis) |
 | EV-ST-009 | Distinct directions at matched energy | E1 | [Selected proof](spacetime/EV-ST-009/README.md) |
+| EV-ST-010 | Wisconsin clock gradient and identification | E1 | [Processed data and conditional proof](spacetime/EV-ST-010/README.md) |
 
 ## Source editions and replay
 
-Each row above links to its source in the [original nine-record edition](../CITATION.md). Use the same checkout for the notes, scripts and [expected output](../checks/expected.json). Run `python -B checks/check.py` for the exact values below and `python -B checks/verify.py` for the comparison. The expected message is `PASS: exact loop and energy identities match expected.json`.
+EV-ST-001 through EV-ST-009 link to sources from the [original nine-record edition](../CITATION.md). Use the same checkout for the notes, scripts and [expected output](../checks/expected.json). Run `python -B checks/check.py` for the exact values below and `python -B checks/verify.py` for the comparison. The expected message is `PASS: exact loop and energy identities match expected.json`.
 
 | Record | What the commands establish or why no command applies |
 |---|---|
@@ -29,6 +30,7 @@ Each row above links to its source in the [original nine-record edition](../CITA
 | EV-ST-007 | Source audit only. Follow the bibliographic links. The algebra script makes no observational comparison. |
 | EV-ST-008 | The determinant coefficient reduces to 2 A B given the slope hypothesis. No dynamical proof of that hypothesis is included. |
 | EV-ST-009 | The norm and bilinear mean are 11/2 and 7/2. The pairings have opposite imaginary terms of magnitude 7 d³/4 for positive d. The full flow, minimum selection and short-time error bounds are outside this check. |
+| EV-ST-010 | [Clock and rate note, 2026-12-14](spacetime/EV-ST-010/README.md). Run `python -B checks/verify.py --data DATA` on the cited Zenodo v1 files. Expect a mean of −12.362409, reference −10.907308 per vertical cm in units of 10⁻¹⁹ and opposite normalized model slopes ±8/5. Compare [expected outputs](../checks/ev-st-010.json). |
 
 ## Reserved domain codes
 

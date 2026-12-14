@@ -4,7 +4,7 @@
 
 The first series studies this question in finite exchange models. It pairs two geometric loops with a population reading. Two opposite density profiles can match the initial readings and the full energy while giving opposite population transfers. A separate condition on the loop velocity determines whether one common change of speed can explain both readings.
 
-[Read the two-loop construction](domains/spacetime/EV-ST-001/README.md) · [Follow the energy calculation](domains/spacetime/EV-ST-009/README.md) · [Browse all nine records](domains/RESEARCH-MAP.md)
+[Read the two-loop construction](domains/spacetime/EV-ST-001/README.md) · [Follow the energy calculation](domains/spacetime/EV-ST-009/README.md) · [Browse the evidence map](domains/RESEARCH-MAP.md)
 
 ## What this project tests
 
@@ -15,6 +15,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Two loops](domains/spacetime/EV-ST-001/README.md) | A frame-independent commutator from four samples, with half-trace 463/625 |
 | [Equal energy](domains/spacetime/EV-ST-009/README.md) | Matched charge, quadratic and quartic moments, opposite transfer and a conditional degree-eleven test |
 | [Observation sources](observations/README.md) | What was accessible for six proposed experiments and a separate optical network |
+| [Wisconsin clock gradient](domains/spacetime/EV-ST-010/README.md) | Published data reduction, a weak-field reference and a limit on identifying a physical clock |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -29,14 +30,16 @@ python -B checks/verify.py
 
 The first script prints exact results. The second compares them with [the expected JSON](checks/expected.json). The checks do not read a private checkout, download data or simulate the flow. See [the source](checks/check.py) for the assumptions they test.
 
-## Scope of the first release
+For the [Wisconsin data check](domains/spacetime/EV-ST-010/README.md#reproduce-the-data-check), add `--data DATA` to the verifier with the four cited CSVs in DATA. Without them the measurement reduction is skipped.
 
-The map contains nine records, with selected proofs and a source guide. The current material establishes no correspondence between the time variable in the model and physical clock readings. It gives no experimental confirmation of TECT, continuum statement or evidence of a new theory of gravity. The research notes are open to scrutiny. They have not received independent peer review.
+## Scope
+
+The map contains selected proofs, summaries and a source guide. The current material establishes no correspondence between the time variable in the model and physical clock readings. It gives no experimental confirmation of TECT, continuum statement or evidence of a new theory of gravity. The research notes are open to scrutiny. They have not received independent peer review.
 
 ## Reproduction limits and attribution
 
 The [record guide](domains/RESEARCH-MAP.md) identifies the source, edition, command and expected result for each entry. The four-sample loop is a kinematic example. The energy calculation assumes an order field and a loop-velocity condition. Neither check reconstructs a minimizing sector, solves the full evolution or identifies a laboratory clock. E0 and E1 do not constitute independent experimental validation.
 
-Jusang Lee licenses rights-held original material published here under [Creative Commons Attribution 4.0 International](LICENSE) (CC-BY-4.0). Third-party sources, data, software dependencies and other third-party material retain their own terms. Unpublished material is excluded. See [how to cite the exact version](CITATION.md).
+The repository-wide [Creative Commons Attribution 4.0 International license](LICENSE) (CC-BY-4.0) applies to all current and future original material published here for which Jusang Lee holds the necessary rights. One license at the root covers the repository. Third-party sources, data, software dependencies and other third-party material retain their own terms. Unpublished material is excluded. See [how to cite the exact version](CITATION.md).
 
 Questions and counterexamples are welcome. Please give the record ID, the disputed assumption or calculation, and the smallest reproducible example.

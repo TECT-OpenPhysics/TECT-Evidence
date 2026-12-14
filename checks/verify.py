@@ -1,12 +1,35 @@
-"""Compare standalone exact calculations with the public result."""
+"""Compare the standalone checks with the public expected outputs."""
+import argparse
 import json
 from pathlib import Path
 import subprocess
 import sys
 
 base = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser()
+parser.add_argument("--data", type=Path, help="folder of Zheng et al. Fig1 through Fig4 CSVs")
+args = parser.parse_args()
+
+
+def run(script, *paths):
+    return json.loads(subprocess.check_output([sys.executable, "-I", "-B", "-X", "utf8", str(base/script), *paths]))
+
+
 expected = json.loads((base/"expected.json").read_bytes())
-actual = json.loads(subprocess.check_output([sys.executable, "-B", str(base/"check.py")]))
-if actual != expected:
+if run("check.py") != expected:
     raise SystemExit("Public algebra differs from expected.json")
 print("PASS: exact loop and energy identities match expected.json")
+test = json.loads((base/"ev-st-010.json").read_bytes())
+if run("pair.py") != test["phase_pair"]:
+    raise SystemExit("Phase-rate identities differ")
+data = test["clocks"]
+baseline = run("clock.py")
+if baseline != {k: data[k] for k in ("reference","systematic_supplied","table_correction","table_rss")}:
+    raise SystemExit("Reference or budget differs")
+print("PASS: EV-ST-010 exact mode identities, benchmark and printed budget")
+if args.data is not None:
+    if run("clock.py", args.data.resolve()) != data:
+        raise SystemExit("Processed data reduction differs")
+    print("PASS: four processed tables match ev-st-010.json")
+else:
+    print("SKIP: table reduction requires --data with four original CSVs")

@@ -14,6 +14,8 @@ The source review separates clock comparisons from measurements of material dyna
 | Chicago, 2023 | Density-dependent atom and molecule oscillations. Approximate figure readings only. A material response cannot establish clock universality. | [Article](https://doi.org/10.1038/s41567-023-02139-8) · [Zhang et al., Fig. 4](https://arxiv.org/abs/2207.08295v2) |
 | European optical network, March 2023 campaign | Additional multi-clock comparisons. Links share clocks and cannot be counted as independent tests. | [Pizzocaro et al., manuscript](https://arxiv.org/abs/2604.27963v2) · [Data release](https://doi.org/10.5281/zenodo.16539534) |
 
+The [Wisconsin reconstruction](../domains/spacetime/EV-ST-010/README.md) includes the dispersion correction for the fourteen published run slopes. The source audit itself remains E0.
+
 ## Reusing the sources
 
 Retrieve data from the linked repositories and record the release, original file names, version, terms and checksums. Keep processed tables separate from digitized figures and published summaries. A figure estimate has additional extraction error. A missing timestamp limits cross-series alignment. A test of a physical hypothesis also needs an independently calibrated measurement map and a prediction withheld from calibration.

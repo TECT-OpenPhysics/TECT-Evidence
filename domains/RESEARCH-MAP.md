@@ -17,6 +17,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-011 | A clock from two exchange readings | E1 | [Conditional proof and interval checks](spacetime/EV-ST-011/README.md) |
 | EV-ST-012 | Two synchronized sites | E1 | [Initial rate, density control and conditional return](spacetime/EV-ST-012/README.md) |
 | EV-ST-013 | Timing offsets over repeated cycles | E1 | [Conditional spectral and block bounds](spacetime/EV-ST-013/README.md) |
+| EV-ST-014 | Persistent spatial variation | E1 | [Directional geometry and conditional persistence](spacetime/EV-ST-014/README.md) |
 
 ## Source editions and replay
 
@@ -37,6 +38,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-011 | [Exchange clock, 2026-12-14](spacetime/EV-ST-011/README.md). Run `python -B checks/period.py` for [expected intervals](../checks/period.json) and `python -B checks/verify.py` for comparison. Expect 12 < T < 14 and −220 < dT/dh < −120 in the stated band. The calculation assumes the reduced model and coefficient bounds. No physical time conversion is tested. |
 | EV-ST-012 | [Two clocks, 2026-12-14](spacetime/EV-ST-012/README.md). Run `python -B checks/sites.py` and `python -B checks/verify.py`. Expect the cubic-sine gap −24 Y k⁴ and the conditional event coefficient −2 r / f in [sites.json](../checks/sites.json). The dynamical input r is outside this excerpt. |
 | EV-ST-013 | [Repeated arrivals, 2026-12-14](spacetime/EV-ST-013/README.md). Run `python -B checks/returns.py` on [turns.json](../checks/turns.json) and `python -B checks/verify.py`. Expect the first derivatives +233.00109 and −67.58097, envelope 268 and corrected gap 1090824 grid units in [returns.json](../checks/returns.json). The return matrices and nonlinear remainder are outside this check. |
+| EV-ST-014 | [Directional variation, 2026-12-14](spacetime/EV-ST-014/README.md). Run `python -B checks/texture.py` and `python -B checks/verify.py`. Expect weighted peak to mean 27/10 and an unweighted slab factor 115248/28561 in [texture.json](../checks/texture.json). The minimizer hypotheses and traveling family are outside the public check. |
 
 ## Reserved domain codes
 

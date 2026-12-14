@@ -42,3 +42,6 @@ print("PASS: EV-ST-012 site identities match sites.json")
 if run("returns.py") != json.loads((base/"returns.json").read_bytes()):
     raise SystemExit("Timing bounds differ from returns.json")
 print("PASS: EV-ST-013 conditional timing bounds match returns.json")
+if run("texture.py") != json.loads((base/"texture.json").read_bytes()):
+    raise SystemExit("Directional geometry differs from texture.json")
+print("PASS: EV-ST-014 directional geometry matches texture.json")

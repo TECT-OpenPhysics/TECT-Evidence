@@ -1,0 +1,11 @@
+{
+  "angular_shape": "64 cos^6(theta) sin^2(theta)",
+  "common_phase_invariant": true,
+  "direction_slab_factor_lower": "115248/28561",
+  "domain": "Projective density requires nonzero order norm. Weighted density is regular.",
+  "opposite_shift_cross_term_verified": true,
+  "peak_to_mean": "27/10",
+  "projector_metric": true,
+  "shape_mean": "5/2",
+  "shape_peak": "27/4"
+}

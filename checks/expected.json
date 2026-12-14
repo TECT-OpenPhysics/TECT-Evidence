@@ -1,0 +1,15 @@
+{
+  "geometry": {
+    "D": "162/625",
+    "half_trace": "463/625"
+  },
+  "scope": "Exact identities. The common loop slope is an assumption.",
+  "transfer": {
+    "bilinear_mean": "7/2",
+    "conditional_degree_11": "2*A*B",
+    "fourth_numerator": "3*d**4/8 + 3*d**2 + 1",
+    "order_norm": "11/2",
+    "pairing_minus": "7*I*d**3/4 + 1",
+    "pairing_plus": "-7*I*d**3/4 + 1"
+  }
+}

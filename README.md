@@ -1,0 +1,36 @@
+# TECT Evidence
+
+**Can two fields agree at every sampled point and have the same total charge and energy, yet start moving in different directions?**
+
+The first series studies this question in finite exchange models. It pairs two geometric loops with a population reading. Two opposite density profiles can match the initial readings and the full energy while giving opposite population transfers. A separate condition on the loop velocity determines whether one common change of speed can explain both readings.
+
+[Read the two-loop construction](domains/spacetime/EV-ST-001/README.md) · [Follow the energy calculation](domains/spacetime/EV-ST-009/README.md) · [Browse all nine records](domains/RESEARCH-MAP.md)
+
+## What this project tests
+
+TECT Evidence examines consequences of candidate models, compares alternatives and records observations that could support or contradict them. A mathematical result inside a model has a different role from a measured signal. Every entry identifies its assumptions, limits and evidence level.
+
+| Starting point | What you can verify |
+|---|---|
+| [Two loops](domains/spacetime/EV-ST-001/README.md) | A frame-independent commutator from four samples, with half-trace 463/625 |
+| [Equal energy](domains/spacetime/EV-ST-009/README.md) | Matched charge, quadratic and quartic moments, opposite transfer and a conditional degree-eleven test |
+| [Observation sources](observations/README.md) | What was accessible for six proposed experiments and a separate optical network |
+| [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
+
+## Reproduce the public algebra
+
+With Python 3.12 and SymPy 1.14 in a local environment, run
+
+```sh
+python -m pip install -r requirements.txt
+python -B checks/check.py
+python -B checks/verify.py
+```
+
+The first script prints exact results. The second compares them with [the expected JSON](checks/expected.json). The checks do not read a private checkout, download data or simulate the flow. See [the source](checks/check.py) for the assumptions they test.
+
+## Scope of the first release
+
+The map contains nine records, with selected proofs and a source guide. The current material establishes no correspondence between the time variable in the model and physical clock readings. It gives no experimental confirmation of TECT, continuum statement or evidence of a new theory of gravity. The research notes are open to scrutiny. They have not received independent peer review.
+
+Questions and counterexamples are welcome. Please give the record ID, the disputed assumption or calculation, and the smallest reproducible example.

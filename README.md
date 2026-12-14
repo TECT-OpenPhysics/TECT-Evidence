@@ -33,4 +33,10 @@ The first script prints exact results. The second compares them with [the expect
 
 The map contains nine records, with selected proofs and a source guide. The current material establishes no correspondence between the time variable in the model and physical clock readings. It gives no experimental confirmation of TECT, continuum statement or evidence of a new theory of gravity. The research notes are open to scrutiny. They have not received independent peer review.
 
+## Reproduction limits and attribution
+
+The [record guide](domains/RESEARCH-MAP.md) identifies the source, edition, command and expected result for each entry. The four-sample loop is a kinematic example. The energy calculation assumes an order field and a loop-velocity condition. Neither check reconstructs a minimizing sector, solves the full evolution or identifies a laboratory clock. E0 and E1 do not constitute independent experimental validation.
+
+Jusang Lee licenses rights-held original material published here under [Creative Commons Attribution 4.0 International](LICENSE) (CC-BY-4.0). Third-party sources, data, software dependencies and other third-party material retain their own terms. Unpublished material is excluded. See [how to cite the exact version](CITATION.md).
+
 Questions and counterexamples are welcome. Please give the record ID, the disputed assumption or calculation, and the smallest reproducible example.

@@ -16,6 +16,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Equal energy](domains/spacetime/EV-ST-009/README.md) | Matched charge, quadratic and quartic moments, opposite transfer and a conditional degree-eleven test |
 | [Observation sources](observations/README.md) | What was accessible for six proposed experiments and a separate optical network |
 | [Wisconsin clock gradient](domains/spacetime/EV-ST-010/README.md) | Published data reduction, a weak-field reference and a limit on identifying a physical clock |
+| [Internal exchange clock](domains/spacetime/EV-ST-011/README.md) | A directed tick, elapsed model time from two ordered readings and a period that changes with energy |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -31,6 +32,8 @@ python -B checks/verify.py
 The first script prints exact results. The second compares them with [the expected JSON](checks/expected.json). The checks do not read a private checkout, download data or simulate the flow. See [the source](checks/check.py) for the assumptions they test.
 
 For the [Wisconsin data check](domains/spacetime/EV-ST-010/README.md#reproduce-the-data-check), add `--data DATA` to the verifier with the four cited CSVs in DATA. Without them the measurement reduction is skipped.
+
+For [the internal clock](domains/spacetime/EV-ST-011/README.md), `python -B checks/period.py` prints [rational interval bounds](checks/period.json) under stated coefficient assumptions. The verifier checks this output without experimental data. It does not verify that a physical system realizes these assumptions.
 
 ## Scope
 

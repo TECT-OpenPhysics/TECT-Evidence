@@ -33,3 +33,6 @@ if args.data is not None:
     print("PASS: four processed tables match ev-st-010.json")
 else:
     print("SKIP: table reduction requires --data with four original CSVs")
+if run("period.py") != json.loads((base/"period.json").read_bytes()):
+    raise SystemExit("Period certificate differs from period.json")
+print("PASS: EV-ST-011 period coefficient bounds match period.json")

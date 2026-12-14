@@ -18,6 +18,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Wisconsin clock gradient](domains/spacetime/EV-ST-010/README.md) | Published data reduction, a weak-field reference and a limit on identifying a physical clock |
 | [Internal exchange clock](domains/spacetime/EV-ST-011/README.md) | A directed tick, elapsed model time from two ordered readings and a period that changes with energy |
 | [Two separated clocks](domains/spacetime/EV-ST-012/README.md) | How synchronized instruments can separate and why the next tick requires its own calculation |
+| [Repeated arrivals](domains/spacetime/EV-ST-013/README.md) | A reversal on the second tick and bounded oscillations at first order under specified spectral assumptions |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -37,6 +38,8 @@ For the [Wisconsin data check](domains/spacetime/EV-ST-010/README.md#reproduce-t
 For [the internal clock](domains/spacetime/EV-ST-011/README.md), `python -B checks/period.py` prints [rational interval bounds](checks/period.json) under stated coefficient assumptions. The verifier checks this output without experimental data. It does not verify that a physical system realizes these assumptions.
 
 For [the two-site comparison](domains/spacetime/EV-ST-012/README.md), `python -B checks/sites.py` prints the [symbolic tests](checks/sites.json). They include a counterexample to a point-energy rule. The sign of the full return sensitivity is outside this public check.
+
+For [repeated arrivals](domains/spacetime/EV-ST-013/README.md), `python -B checks/returns.py` checks integer and rational consequences of [the supplied spectrum](checks/turns.json). Compare with [the expected output](checks/returns.json). The original integration and nonlinear stability proof are outside the public check.
 
 ## Scope
 

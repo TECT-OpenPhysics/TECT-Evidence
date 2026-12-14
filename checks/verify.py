@@ -39,3 +39,6 @@ print("PASS: EV-ST-011 period coefficient bounds match period.json")
 if run("sites.py") != json.loads((base/"sites.json").read_bytes()):
     raise SystemExit("Site algebra differs from sites.json")
 print("PASS: EV-ST-012 site identities match sites.json")
+if run("returns.py") != json.loads((base/"returns.json").read_bytes()):
+    raise SystemExit("Timing bounds differ from returns.json")
+print("PASS: EV-ST-013 conditional timing bounds match returns.json")

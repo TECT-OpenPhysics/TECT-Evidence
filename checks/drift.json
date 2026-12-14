@@ -1,0 +1,9 @@
+{
+  "angle_to_swap": "pi/4",
+  "conditional_chain_projection": true,
+  "high_minus_low": "4",
+  "linear_growth": "momentum / slope",
+  "matched_quadratic_energy": true,
+  "scope": "Algebra under a specified translation chain and standing profile",
+  "shape_change_per_speed": "16*t"
+}

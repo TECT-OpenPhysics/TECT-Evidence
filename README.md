@@ -20,6 +20,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Two separated clocks](domains/spacetime/EV-ST-012/README.md) | How synchronized instruments can separate and why the next tick requires its own calculation |
 | [Repeated arrivals](domains/spacetime/EV-ST-013/README.md) | A reversal on the second tick and bounded oscillations at first order under specified spectral assumptions |
 | [Persistent spatial variation](domains/spacetime/EV-ST-014/README.md) | A phase-independent measure of local directional change and two spatial contrasts for a prescribed profile |
+| [Moving high regions](domains/spacetime/EV-ST-015/README.md) | A translation can exchange two readings at matched charge and energy under explicit stability and momentum assumptions |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -43,6 +44,8 @@ For [the two-site comparison](domains/spacetime/EV-ST-012/README.md), `python -B
 For [repeated arrivals](domains/spacetime/EV-ST-013/README.md), `python -B checks/returns.py` checks integer and rational consequences of [the supplied spectrum](checks/turns.json). Compare with [the expected output](checks/returns.json). The original integration and nonlinear stability proof are outside the public check.
 
 For [local directional variation](domains/spacetime/EV-ST-014/README.md), `python -B checks/texture.py` prints the [geometry checks](checks/texture.json). The proof of persistence is conditional on the specified symmetry and energy assumptions. The public program does not test the underlying dynamics.
+
+For [translation and shape](domains/spacetime/EV-ST-015/README.md), `python -B checks/drift.py` prints the [drift identities](checks/drift.json). The proof assumes orbital control and a translation response. The full model and its Hessian are outside the public calculation.
 
 ## Scope
 

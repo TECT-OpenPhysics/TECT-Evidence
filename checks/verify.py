@@ -45,3 +45,6 @@ print("PASS: EV-ST-013 conditional timing bounds match returns.json")
 if run("texture.py") != json.loads((base/"texture.json").read_bytes()):
     raise SystemExit("Directional geometry differs from texture.json")
 print("PASS: EV-ST-014 directional geometry matches texture.json")
+if run("drift.py") != json.loads((base/"drift.json").read_bytes()):
+    raise SystemExit("Drift identities differ from drift.json")
+print("PASS: EV-ST-015 drift identities match drift.json")

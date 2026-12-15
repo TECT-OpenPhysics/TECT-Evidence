@@ -1,0 +1,22 @@
+{
+  "full_turn_displacement": 0,
+  "half_turn_reverses_speed": true,
+  "harmonic_weights": [
+    -1,
+    0,
+    -1,
+    -3
+  ],
+  "scope": "Conditional identities only. No spectral certificate or drift inference.",
+  "site_weights": [
+    -4,
+    4,
+    -4,
+    -12
+  ],
+  "trace_degree": 84,
+  "translation_control": [
+    1,
+    16
+  ]
+}

@@ -21,6 +21,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Repeated arrivals](domains/spacetime/EV-ST-013/README.md) | A reversal on the second tick and bounded oscillations at first order under specified spectral assumptions |
 | [Persistent spatial variation](domains/spacetime/EV-ST-014/README.md) | A phase-independent measure of local directional change and two spatial contrasts for a prescribed profile |
 | [Moving high regions](domains/spacetime/EV-ST-015/README.md) | A translation can exchange two readings at matched charge and energy under explicit stability and momentum assumptions |
+| [Motion at zero axial momentum](domains/spacetime/EV-ST-016/README.md) | Why a location can change and return, and what limits accumulation under explicit spectral assumptions |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -46,6 +47,8 @@ For [repeated arrivals](domains/spacetime/EV-ST-013/README.md), `python -B check
 For [local directional variation](domains/spacetime/EV-ST-014/README.md), `python -B checks/texture.py` prints the [geometry checks](checks/texture.json). The proof of persistence is conditional on the specified symmetry and energy assumptions. The public program does not test the underlying dynamics.
 
 For [translation and shape](domains/spacetime/EV-ST-015/README.md), `python -B checks/drift.py` prints the [drift identities](checks/drift.json). The proof assumes orbital control and a translation response. The full model and its Hessian are outside the public calculation.
+
+For [motion and return](domains/spacetime/EV-ST-016/README.md), `python -B checks/reversal.py` prints the [half-return and detector identities](checks/reversal.json). The finite-window argument assumes the signed frequency gaps. The public check does not establish those gaps or a nonlinear orbit.
 
 ## Scope
 

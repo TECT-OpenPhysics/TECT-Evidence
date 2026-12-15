@@ -48,3 +48,6 @@ print("PASS: EV-ST-014 directional geometry matches texture.json")
 if run("drift.py") != json.loads((base/"drift.json").read_bytes()):
     raise SystemExit("Drift identities differ from drift.json")
 print("PASS: EV-ST-015 drift identities match drift.json")
+if run("reversal.py") != json.loads((base/"reversal.json").read_bytes()):
+    raise SystemExit("Reversal identities differ from reversal.json")
+print("PASS: EV-ST-016 reversal identities match reversal.json")

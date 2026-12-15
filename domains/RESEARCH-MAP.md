@@ -24,6 +24,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-018 | Motion on a resonance | E1 | [Conditional time reversal and exact return](spacetime/EV-ST-018/README.md) |
 | EV-ST-019 | Motion with opposing momenta | E1 | [Conditional drift and response](spacetime/EV-ST-019/README.md) |
 | EV-ST-020 | Degree-84 response | E1 | [Normalized paired recurrence](spacetime/EV-ST-020/README.md) |
+| EV-ST-021 | Vector transport and backward moments | E1 | [Second calculation](spacetime/EV-ST-021/README.md) |
 
 ## Source editions and replay
 
@@ -51,6 +52,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-018 | [Resonant return, 2026-12-15](spacetime/EV-ST-018/README.md). Run `python -B checks/resonance.py` and `python -B checks/verify.py`. Expect signed traces -3 and 0 and a shifted example of mean 1 in [resonance.json](../checks/resonance.json). The code checks arithmetic and identities only. |
 | EV-ST-019 | [Conditional drift, 2026-12-15](spacetime/EV-ST-019/README.md). Run `python -B checks/counterflow.py` and `python -B checks/verify.py`. Expect inverse slope `1/sigma`, toy mean `c` and zero control mean in [counterflow.json](../checks/counterflow.json). Symbolic controls only. |
 | EV-ST-020 | [Paired coefficient, 2026-12-15](spacetime/EV-ST-020/README.md). Run `python -B checks/paired.py` and `python -B checks/verify.py`. Expect 21159 modulo 50513 and 11921 modulo 50849 in [paired.json](../checks/paired.json). The original-parameter continuation is outside this excerpt. |
+| EV-ST-021 | [Backward moments, 2026-12-15](spacetime/EV-ST-021/README.md). Run `python -B checks/moments.py` and `python -B checks/verify.py`. Expect 6312 modulo 60257 and 21159 modulo 50513 in [moments.json](../checks/moments.json). The two methods share the normalized polynomial. |
 
 ## Reserved domain codes
 

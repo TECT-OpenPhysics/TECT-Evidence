@@ -63,3 +63,6 @@ print("PASS: EV-ST-019 conditional drift identities match counterflow.json")
 if run("paired.py") != json.loads((base/"paired.json").read_bytes()):
     raise SystemExit("Paired recurrence differs from paired.json")
 print("PASS: EV-ST-020 paired recurrence matches paired.json")
+if run("moments.py") != json.loads((base/"moments.json").read_bytes()):
+    raise SystemExit("Backward moments differ from moments.json")
+print("PASS: EV-ST-021 backward moments match moments.json")

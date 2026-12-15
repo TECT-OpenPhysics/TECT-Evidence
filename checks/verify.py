@@ -69,3 +69,6 @@ print("PASS: EV-ST-021 backward moments match moments.json")
 if run("events.py") != json.loads((base/"events.json").read_bytes()):
     raise SystemExit("Event inequalities differ from events.json")
 print("PASS: EV-ST-022 event inequalities match events.json")
+if run("strip.py") != json.loads((base/"strip.json").read_bytes()):
+    raise SystemExit("Spatial count tests differ from strip.json")
+print("PASS: EV-ST-023 spatial count tests match strip.json")

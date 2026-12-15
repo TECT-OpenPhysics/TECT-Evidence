@@ -28,6 +28,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [A degree-84 coefficient](domains/spacetime/EV-ST-020/README.md) | An exact nonzero response in a seven-variable polynomial calculation |
 | [Backward moments](domains/spacetime/EV-ST-021/README.md) | A second derivation of the same normalized response, with a new finite-field test |
 | [Two event clocks](domains/spacetime/EV-ST-022/README.md) | Conditional cumulative lag of either sign, a zero control and a bound on motion error |
+| [Matched crossings](domains/spacetime/EV-ST-023/README.md) | A spatial bound on excess events and a counterexample to matching by strongest line alone |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -67,6 +68,8 @@ For [the degree-84 calculation](domains/spacetime/EV-ST-020/README.md), `python 
 For [the second calculation](domains/spacetime/EV-ST-021/README.md), `python -B checks/moments.py` prints the [moment checks](checks/moments.json). The new code solves for seven momenta and averages test monomials in descending degrees. This is an internal mathematical cross-check.
 
 For [two event clocks](domains/spacetime/EV-ST-022/README.md), `python -B checks/events.py` prints the [conditional timing inequalities](checks/events.json). These separate accumulated lag from position errors under given frequency and signal bounds.
+
+For [matched crossings](domains/spacetime/EV-ST-023/README.md), `python -B checks/strip.py` prints the [spatial count controls](checks/strip.json). The proof assumes a finite spatial degree and checks regularity separately from spectral dominance.
 
 ## Scope
 

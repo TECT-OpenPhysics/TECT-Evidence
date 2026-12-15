@@ -1,0 +1,17 @@
+{
+  "spatial_degree": 12,
+  "two_cut_bound": 24,
+  "synchronized_strip_bound": 12,
+  "even_cosine_strip_bound": 3,
+  "sharp_example": 12,
+  "fold_indices": [
+    1,
+    -1
+  ],
+  "same_largest_line_events": [
+    1,
+    2
+  ],
+  "conditional_lag_below": "1/2",
+  "scope": "Signal identities and error inequalities only. Examples are not EXCH trajectories."
+}

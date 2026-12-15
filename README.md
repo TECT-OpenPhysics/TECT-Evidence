@@ -29,6 +29,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Backward moments](domains/spacetime/EV-ST-021/README.md) | A second derivation of the same normalized response, with a new finite-field test |
 | [Two event clocks](domains/spacetime/EV-ST-022/README.md) | Conditional cumulative lag of either sign, a zero control and a bound on motion error |
 | [Matched crossings](domains/spacetime/EV-ST-023/README.md) | A spatial bound on excess events and a counterexample to matching by strongest line alone |
+| [Two initial readings](domains/spacetime/EV-ST-024/README.md) | Independent access to two signals, their subsequent dependence and a bounded quarter-period shift |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -70,6 +71,8 @@ For [the second calculation](domains/spacetime/EV-ST-021/README.md), `python -B 
 For [two event clocks](domains/spacetime/EV-ST-022/README.md), `python -B checks/events.py` prints the [conditional timing inequalities](checks/events.json). These separate accumulated lag from position errors under given frequency and signal bounds.
 
 For [matched crossings](domains/spacetime/EV-ST-023/README.md), `python -B checks/strip.py` prints the [spatial count controls](checks/strip.json). The proof assumes a finite spatial degree and checks regularity separately from spectral dominance.
+
+For [two initial readings](domains/spacetime/EV-ST-024/README.md), `python -B checks/transfer.py` prints the [symbolic transfer checks](checks/transfer.json). The frequency law is an input to the public example.
 
 ## Scope
 

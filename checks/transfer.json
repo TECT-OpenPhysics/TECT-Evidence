@@ -1,0 +1,15 @@
+{
+  "initial_rank": 4,
+  "transfer": "-I*s",
+  "aligned_determinant": "(L - M)*(3*L - M)*(x - y)**2*(x + y)**2",
+  "powers": [
+    "5/8",
+    "1/8"
+  ],
+  "relative_product": "c**2 + I*s**2/2",
+  "late_phase": "pi/2",
+  "acceleration_factor": "1/2",
+  "early_time_factor": "-1/32",
+  "cancellation": "a*b + b**2",
+  "scope": "Exact signal identities only. No existence, model input, apparatus or calibration check."
+}

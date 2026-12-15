@@ -72,3 +72,6 @@ print("PASS: EV-ST-022 event inequalities match events.json")
 if run("strip.py") != json.loads((base/"strip.json").read_bytes()):
     raise SystemExit("Spatial count tests differ from strip.json")
 print("PASS: EV-ST-023 spatial count tests match strip.json")
+if run("transfer.py") != json.loads((base/"transfer.json").read_bytes()):
+    raise SystemExit("Transfer identities differ from transfer.json")
+print("PASS: EV-ST-024 transfer identities match transfer.json")

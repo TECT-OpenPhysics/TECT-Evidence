@@ -35,6 +35,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Independent choices](domains/quantum-correlations/EV-QC-002/README.md) | Four matched inputs, two opposite zeros and a projected cubic cross term |
 | [Sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md) | Identical local frequencies and opposite raw product means on the same four fields |
 | [CHSH assumptions](domains/quantum-correlations/EV-QC-004/README.md) | One eight-input example separates complete trials, coincidence selection and source bias |
+| [Sharp CHSH ceilings](domains/quantum-correlations/EV-QC-005/README.md) | Local signs give at most two. A classical cross input can give four with every trial retained. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -88,6 +89,8 @@ For [independent choices](domains/quantum-correlations/EV-QC-002/README.md), `py
 For [sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md), `python -B checks/sampling.py` prints [three laws on the same inputs](checks/sampling.json). The raw means are 1/2, -1/2 and 0.
 
 For [trial selection](domains/quantum-correlations/EV-QC-004/README.md), `python -B checks/trials.py` prints [three CHSH tables](checks/trials.json). Only the complete common sample justifies the local bound in this example.
+
+For [sharp ceilings](domains/quantum-correlations/EV-QC-005/README.md), `python -B checks/ceilings.py` prints [local extrema and a cross-input control](checks/ceilings.json). The two cases differ in which settings reach each response.
 
 ## Scope
 

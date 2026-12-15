@@ -1,0 +1,61 @@
+{
+  "order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "local_extrema": [
+    -2,
+    2
+  ],
+  "local_assignments": 16,
+  "margin": "1/1000",
+  "coupled": [
+    {
+      "target": 1,
+      "first_atom": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "score": 4
+    },
+    {
+      "target": -1,
+      "first_atom": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "score": -4
+    }
+  ],
+  "scope": "Ideal threshold example with a remote input. No isolated Bell experiment."
+}

@@ -93,3 +93,7 @@ print("PASS: EV-QC-003 three laws match sampling.json")
 if run("trials.py") != json.loads((base/"trials.json").read_bytes()):
     raise SystemExit("CHSH trial controls differ from trials.json")
 print("PASS: EV-QC-004 CHSH trial controls match trials.json")
+
+if run("ceilings.py") != json.loads((base/"ceilings.json").read_bytes()):
+    raise SystemExit("CHSH ceilings differ from ceilings.json")
+print("PASS: EV-QC-005 CHSH ceilings match ceilings.json")

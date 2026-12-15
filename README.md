@@ -23,6 +23,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Moving high regions](domains/spacetime/EV-ST-015/README.md) | A translation can exchange two readings at matched charge and energy under explicit stability and momentum assumptions |
 | [Motion at zero axial momentum](domains/spacetime/EV-ST-016/README.md) | Why a location can change and return, and what limits accumulation under explicit spectral assumptions |
 | [Bounded displacement](domains/spacetime/EV-ST-017/README.md) | When a reflection and a frequency bound prevent even slow accumulation on an invariant graph |
+| [Exact resonant returns](domains/spacetime/EV-ST-018/README.md) | Why time reversal can cancel motion even when spatial reflection gives a different orbit |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -52,6 +53,8 @@ For [translation and shape](domains/spacetime/EV-ST-015/README.md), `python -B c
 For [motion and return](domains/spacetime/EV-ST-016/README.md), `python -B checks/reversal.py` prints the [half-return and detector identities](checks/reversal.json). The finite-window argument assumes the signed frequency gaps. The public check does not establish those gaps or a nonlinear orbit.
 
 For [bounded displacement](domains/spacetime/EV-ST-017/README.md), `python -B checks/torus.py` prints the [torus identities](checks/torus.json). The calculation tests a scalar normalization, an odd example and the exponents. Graph existence and the model-specific frequency checks are outside this excerpt.
+
+For [resonant returns](domains/spacetime/EV-ST-018/README.md), `python -B checks/resonance.py` prints the [winding and return controls](checks/resonance.json). The model-specific endpoint and correction estimates are assumptions in this excerpt.
 
 ## Scope
 

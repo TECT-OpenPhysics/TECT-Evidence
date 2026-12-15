@@ -1,0 +1,40 @@
+{
+  "norm_squared": 20,
+  "center": 8,
+  "pair_power": 2,
+  "pair_fourth": "241/50",
+  "autocorrelation": [
+    20,
+    15,
+    6,
+    1
+  ],
+  "projected_centers": [
+    [
+      482,
+      0,
+      482,
+      0
+    ],
+    [
+      462,
+      20,
+      20,
+      462
+    ],
+    [
+      20,
+      462,
+      462,
+      20
+    ],
+    [
+      0,
+      482,
+      0,
+      482
+    ]
+  ],
+  "remote_per_center": "1/8",
+  "scope": "Direct finite Fourier calculation. No actuator or time law."
+}

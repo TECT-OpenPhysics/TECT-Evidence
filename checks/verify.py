@@ -81,3 +81,7 @@ print("PASS: EV-ST-025 overlap and point response match packets.json")
 if run("phases.py") != json.loads((base/"phases.json").read_bytes()):
     raise SystemExit("Phase scores differ from phases.json")
 print("PASS: EV-QC-001 phase scores match phases.json")
+
+if run("choices.py") != json.loads((base/"choices.json").read_bytes()):
+    raise SystemExit("Projected centers differ from choices.json")
+print("PASS: EV-QC-002 four settings match choices.json")

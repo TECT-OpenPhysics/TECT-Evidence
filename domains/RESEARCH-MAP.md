@@ -28,6 +28,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-022 | Accumulated lag and motion | E1 | [Event bounds and controls](spacetime/EV-ST-022/README.md) |
 | EV-ST-023 | Matched crossings and count bounds | E1 | [Conditional proof and counterexamples](spacetime/EV-ST-023/README.md) |
 | EV-ST-024 | Independent inputs and transfer | E1 | [Conditional calculation](spacetime/EV-ST-024/README.md) |
+| EV-ST-025 | Separated packets and a projected cubic term | E1 | [Finite calculation](spacetime/EV-ST-025/README.md) |
 
 ## Source editions and replay
 
@@ -59,6 +60,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-022 | [Two event clocks, 2026-12-15](spacetime/EV-ST-022/README.md). Run `python -B checks/events.py` and `python -B checks/verify.py`. Expect sufficient indices 5 and 24, the common-rate control and a per-angle bound of 2500 in [events.json](../checks/events.json). The signal estimates are assumptions. |
 | EV-ST-023 | [Matched crossings, 2026-12-15](spacetime/EV-ST-023/README.md). Run `python -B checks/strip.py` and `python -B checks/verify.py`. Expect bounds 24 and 12, opposite fold indices and one versus two ticks in [strip.json](../checks/strip.json). The examples are signal tests only. |
 | EV-ST-024 | [Two initial readings, 2026-12-15](spacetime/EV-ST-024/README.md). Run `python -B checks/transfer.py` and `python -B checks/verify.py`. Expect rank 4, phase pi/2 and early factor -1/32 in [transfer.json](../checks/transfer.json). This example assumes the frequency law. |
+| EV-ST-025 | [Packet overlap, 2026-12-15](spacetime/EV-ST-025/README.md). Run `python -B checks/packets.py` and `python -B checks/verify.py`. Expect decreasing overlap and increasing point response with lower endpoints 12396, 24691, 77961 at scale one million in [packets.json](../checks/packets.json). Direct cubic product only. |
 
 ## Reserved domain codes
 

@@ -30,6 +30,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Two event clocks](domains/spacetime/EV-ST-022/README.md) | Conditional cumulative lag of either sign, a zero control and a bound on motion error |
 | [Matched crossings](domains/spacetime/EV-ST-023/README.md) | A spatial bound on excess events and a counterexample to matching by strongest line alone |
 | [Two initial readings](domains/spacetime/EV-ST-024/README.md) | Independent access to two signals, their subsequent dependence and a bounded quarter-period shift |
+| [Packet overlap](domains/spacetime/EV-ST-025/README.md) | Integrated overlap decreases while a projected point response increases at three spacings |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -73,6 +74,8 @@ For [two event clocks](domains/spacetime/EV-ST-022/README.md), `python -B checks
 For [matched crossings](domains/spacetime/EV-ST-023/README.md), `python -B checks/strip.py` prints the [spatial count controls](checks/strip.json). The proof assumes a finite spatial degree and checks regularity separately from spectral dominance.
 
 For [two initial readings](domains/spacetime/EV-ST-024/README.md), `python -B checks/transfer.py` prints the [symbolic transfer checks](checks/transfer.json). The frequency law is an input to the public example.
+
+For [packet overlap](domains/spacetime/EV-ST-025/README.md), `python -B checks/packets.py` prints [rational enclosures](checks/packets.json) for a finite cubic product. The calculation has no time evolution.
 
 ## Scope
 

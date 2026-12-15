@@ -1,0 +1,51 @@
+{
+  "scale": 1000000,
+  "rows": [
+    {
+      "steps": 2,
+      "overlap": [
+        268919,
+        268920
+      ],
+      "local": [
+        12396,
+        12397
+      ],
+      "unprojected": [
+        0,
+        0
+      ]
+    },
+    {
+      "steps": 3,
+      "overlap": [
+        148148,
+        148149
+      ],
+      "local": [
+        24691,
+        24692
+      ],
+      "unprojected": [
+        0,
+        0
+      ]
+    },
+    {
+      "steps": 4,
+      "overlap": [
+        114565,
+        114566
+      ],
+      "local": [
+        77961,
+        77962
+      ],
+      "unprojected": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Direct cubic packet identity only. No nonlinear evolution or physical calibration."
+}

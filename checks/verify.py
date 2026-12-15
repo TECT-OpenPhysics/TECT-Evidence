@@ -75,3 +75,6 @@ print("PASS: EV-ST-023 spatial count tests match strip.json")
 if run("transfer.py") != json.loads((base/"transfer.json").read_bytes()):
     raise SystemExit("Transfer identities differ from transfer.json")
 print("PASS: EV-ST-024 transfer identities match transfer.json")
+if run("packets.py") != json.loads((base/"packets.json").read_bytes()):
+    raise SystemExit("Packet response differs from packets.json")
+print("PASS: EV-ST-025 overlap and point response match packets.json")

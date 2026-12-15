@@ -1,0 +1,10 @@
+{
+  "embedding_lipschitz_power": "1/4",
+  "odd_shift": true,
+  "parameter_lipschitz_power": "3/8",
+  "residual_primitive_power": "23/8",
+  "scope": "Conditional normalization and Fourier controls. No model or KAM certificate.",
+  "single_mode_twist": "-15*a**2/(2*omega) + 3*b",
+  "smallness_power": "3/8",
+  "zero_mean": true
+}

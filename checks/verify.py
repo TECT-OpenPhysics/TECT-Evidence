@@ -51,3 +51,6 @@ print("PASS: EV-ST-015 drift identities match drift.json")
 if run("reversal.py") != json.loads((base/"reversal.json").read_bytes()):
     raise SystemExit("Reversal identities differ from reversal.json")
 print("PASS: EV-ST-016 reversal identities match reversal.json")
+if run("torus.py") != json.loads((base/"torus.json").read_bytes()):
+    raise SystemExit("Torus identities differ from torus.json")
+print("PASS: EV-ST-017 torus identities match torus.json")

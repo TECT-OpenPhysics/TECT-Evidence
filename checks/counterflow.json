@@ -1,0 +1,12 @@
+{
+  "instantaneous_control_mean": 0,
+  "inverse_slope": "1/sigma",
+  "response_identity": true,
+  "scope": "Conditional identities only. No EXCH existence or frequency enclosures.",
+  "shifted_trace_sine": 1,
+  "toy_mean": "c",
+  "toy_windings": [
+    5,
+    2
+  ]
+}

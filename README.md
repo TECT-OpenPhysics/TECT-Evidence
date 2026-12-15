@@ -24,6 +24,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Motion at zero axial momentum](domains/spacetime/EV-ST-016/README.md) | Why a location can change and return, and what limits accumulation under explicit spectral assumptions |
 | [Bounded displacement](domains/spacetime/EV-ST-017/README.md) | When a reflection and a frequency bound prevent even slow accumulation on an invariant graph |
 | [Exact resonant returns](domains/spacetime/EV-ST-018/README.md) | Why time reversal can cancel motion even when spatial reflection gives a different orbit |
+| [Resonant motion with opposing momenta](domains/spacetime/EV-ST-019/README.md) | When zero total axial momentum permits sustained translation on a locked orbit |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -55,6 +56,8 @@ For [motion and return](domains/spacetime/EV-ST-016/README.md), `python -B check
 For [bounded displacement](domains/spacetime/EV-ST-017/README.md), `python -B checks/torus.py` prints the [torus identities](checks/torus.json). The calculation tests a scalar normalization, an odd example and the exponents. Graph existence and the model-specific frequency checks are outside this excerpt.
 
 For [resonant returns](domains/spacetime/EV-ST-018/README.md), `python -B checks/resonance.py` prints the [winding and return controls](checks/resonance.json). The model-specific endpoint and correction estimates are assumptions in this excerpt.
+
+For [opposing momenta](domains/spacetime/EV-ST-019/README.md), `python -B checks/counterflow.py` prints the [conditional drift controls](checks/counterflow.json). Existence, response and continuation are hypotheses of the public argument. The unexcited limit requires a separate test.
 
 ## Scope
 

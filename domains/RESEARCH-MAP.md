@@ -22,6 +22,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-016 | Motion at zero axial momentum | E1 | [Conditional bound, position detector and recurrence](spacetime/EV-ST-016/README.md) |
 | EV-ST-017 | Bounded displacement on invariant tori | E1 | [Conditional graph symmetry and bounded primitive](spacetime/EV-ST-017/README.md) |
 | EV-ST-018 | Motion on a resonance | E1 | [Conditional time reversal and exact return](spacetime/EV-ST-018/README.md) |
+| EV-ST-019 | Motion with opposing momenta | E1 | [Conditional drift and response](spacetime/EV-ST-019/README.md) |
 
 ## Source editions and replay
 
@@ -47,6 +48,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-016 | [Motion and return, 2026-12-15](spacetime/EV-ST-016/README.md). Run `python -B checks/reversal.py` and `python -B checks/verify.py`. Expect zero full-turn displacement, translation controls 1 and 16, and trace degree 84 in [reversal.json](../checks/reversal.json). The model spectrum and orbit are outside this check. |
 | EV-ST-017 | [Torus argument, 2026-12-15](spacetime/EV-ST-017/README.md). Run `python -B checks/torus.py` and `python -B checks/verify.py`. Expect odd shift and zero mean to be true and a primitive exponent of 23/8 in [torus.json](../checks/torus.json). The graph and residual bounds are assumptions. |
 | EV-ST-018 | [Resonant return, 2026-12-15](spacetime/EV-ST-018/README.md). Run `python -B checks/resonance.py` and `python -B checks/verify.py`. Expect signed traces -3 and 0 and a shifted example of mean 1 in [resonance.json](../checks/resonance.json). The code checks arithmetic and identities only. |
+| EV-ST-019 | [Conditional drift, 2026-12-15](spacetime/EV-ST-019/README.md). Run `python -B checks/counterflow.py` and `python -B checks/verify.py`. Expect inverse slope `1/sigma`, toy mean `c` and zero control mean in [counterflow.json](../checks/counterflow.json). Symbolic controls only. |
 
 ## Reserved domain codes
 

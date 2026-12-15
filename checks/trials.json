@@ -1,0 +1,44 @@
+{
+  "order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "columns": [
+    "complete",
+    "coincidences",
+    "biased"
+  ],
+  "products": [
+    [
+      "1/4",
+      "1",
+      "5/8"
+    ],
+    [
+      "1/4",
+      "1",
+      "5/8"
+    ],
+    [
+      "1/4",
+      "1",
+      "5/8"
+    ],
+    [
+      "-1/4",
+      "-1",
+      "-5/8"
+    ]
+  ],
+  "scores": [
+    "1",
+    "4",
+    "5/2"
+  ],
+  "labels": 8,
+  "single_rate": "1/2",
+  "coincidence_rate": "1/4",
+  "scope": "Only the complete column uses one common input law and all trials. No Bell violation."
+}

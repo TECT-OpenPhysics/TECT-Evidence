@@ -34,6 +34,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Quantum correlations](domains/quantum-correlations/EV-QC-001/README.md) | A shared classical phase, bounded product means and a misleading standardized score |
 | [Independent choices](domains/quantum-correlations/EV-QC-002/README.md) | Four matched inputs, two opposite zeros and a projected cubic cross term |
 | [Sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md) | Identical local frequencies and opposite raw product means on the same four fields |
+| [CHSH assumptions](domains/quantum-correlations/EV-QC-004/README.md) | One eight-input example separates complete trials, coincidence selection and source bias |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -85,6 +86,8 @@ For [quantum correlations](domains/quantum-correlations/EV-QC-001/README.md), `p
 For [independent choices](domains/quantum-correlations/EV-QC-002/README.md), `python -B checks/choices.py` prints the [four projected pairs](checks/choices.json). The normalized opposite coefficient is 1/8. This check covers the algebra alone.
 
 For [sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md), `python -B checks/sampling.py` prints [three laws on the same inputs](checks/sampling.json). The raw means are 1/2, -1/2 and 0.
+
+For [trial selection](domains/quantum-correlations/EV-QC-004/README.md), `python -B checks/trials.py` prints [three CHSH tables](checks/trials.json). Only the complete common sample justifies the local bound in this example.
 
 ## Scope
 

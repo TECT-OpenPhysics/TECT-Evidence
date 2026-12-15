@@ -32,6 +32,7 @@ The published series are **EV-ST · Spacetime** and **EV-QC · Quantum correlati
 | EV-QC-001 | Regional dependence and classical correlations | E1 | [Finite reconstruction and shared phase](quantum-correlations/EV-QC-001/README.md) |
 | EV-QC-002 | Independent settings and opposite centers | E1 | [Projected cubic example](quantum-correlations/EV-QC-002/README.md) |
 | EV-QC-003 | Does a fixed readout determine the joint law? | E1 | [Two laws, identical marginal frequencies](quantum-correlations/EV-QC-003/README.md) |
+| EV-QC-004 | Which CHSH assumptions matter? | E1 | [Trial selection and source bias](quantum-correlations/EV-QC-004/README.md) |
 
 ## Source editions and replay
 
@@ -67,6 +68,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-QC-001 | [Shared phase, 2026-12-16](quantum-correlations/EV-QC-001/README.md). Run `python -B checks/phases.py` and `python -B checks/verify.py`. Expect raw score sqrt(2), sign score 2 and standardized score 2 sqrt(2) in [phases.json](../checks/phases.json). Only the first two use outcomes bounded by one. |
 | EV-QC-002 | [Four settings, 2026-12-16](quantum-correlations/EV-QC-002/README.md). Run `python -B checks/choices.py` and `python -B checks/verify.py`. Expect fourth moment 241/50 and opposite coefficient 1/8 in [choices.json](../checks/choices.json). Finite Fourier algebra only. |
 | EV-QC-003 | [Same four inputs, 2026-12-16](quantum-correlations/EV-QC-003/README.md). Run `python -B checks/sampling.py` and `python -B checks/verify.py`. Expect raw means 1/2, -1/2 and 0 in [sampling.json](../checks/sampling.json). Finite preparations only. |
+| EV-QC-004 | [Eight inputs, 2026-12-16](quantum-correlations/EV-QC-004/README.md). Run `python -B checks/trials.py` and `python -B checks/verify.py`. Expect 1 on complete trials and 4 and 5/2 in the two invalid comparisons in [trials.json](../checks/trials.json). |
 
 ## Reserved domain codes
 

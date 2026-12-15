@@ -1,0 +1,79 @@
+{
+  "samples": 8,
+  "order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "profiles": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ]
+  ],
+  "raw": [
+    "sqrt(2)/4",
+    "sqrt(2)/4",
+    "sqrt(2)/4",
+    "-sqrt(2)/4"
+  ],
+  "binary": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/2"
+  ],
+  "raw_score": "sqrt(2)",
+  "binary_score": "2",
+  "standardized_score": "2*sqrt(2)",
+  "corner_scores": [
+    -2,
+    2
+  ],
+  "scope": "One common phase table. Standardized amplitudes exceed one."
+}

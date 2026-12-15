@@ -78,3 +78,6 @@ print("PASS: EV-ST-024 transfer identities match transfer.json")
 if run("packets.py") != json.loads((base/"packets.json").read_bytes()):
     raise SystemExit("Packet response differs from packets.json")
 print("PASS: EV-ST-025 overlap and point response match packets.json")
+if run("phases.py") != json.loads((base/"phases.json").read_bytes()):
+    raise SystemExit("Phase scores differ from phases.json")
+print("PASS: EV-QC-001 phase scores match phases.json")

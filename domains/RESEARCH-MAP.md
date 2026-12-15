@@ -1,6 +1,6 @@
 # Research map
 
-The active domain is **EV-ST · Spacetime**. This name describes the research question. The first series uses a prescribed torus and a canonical time parameter.
+The published series are **EV-ST · Spacetime** and **EV-QC · Quantum correlations**. These labels identify questions. The first series uses a prescribed torus and a canonical time parameter. The second tests whether classical explanations suffice. The broader EV-QM code remains reserved.
 
 | ID | Subject | Grade | Available here |
 |---|---|---|---|
@@ -29,6 +29,7 @@ The active domain is **EV-ST · Spacetime**. This name describes the research qu
 | EV-ST-023 | Matched crossings and count bounds | E1 | [Conditional proof and counterexamples](spacetime/EV-ST-023/README.md) |
 | EV-ST-024 | Independent inputs and transfer | E1 | [Conditional calculation](spacetime/EV-ST-024/README.md) |
 | EV-ST-025 | Separated packets and a projected cubic term | E1 | [Finite calculation](spacetime/EV-ST-025/README.md) |
+| EV-QC-001 | Regional dependence and classical correlations | E1 | [Finite reconstruction and shared phase](quantum-correlations/EV-QC-001/README.md) |
 
 ## Source editions and replay
 
@@ -61,6 +62,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-ST-023 | [Matched crossings, 2026-12-15](spacetime/EV-ST-023/README.md). Run `python -B checks/strip.py` and `python -B checks/verify.py`. Expect bounds 24 and 12, opposite fold indices and one versus two ticks in [strip.json](../checks/strip.json). The examples are signal tests only. |
 | EV-ST-024 | [Two initial readings, 2026-12-15](spacetime/EV-ST-024/README.md). Run `python -B checks/transfer.py` and `python -B checks/verify.py`. Expect rank 4, phase pi/2 and early factor -1/32 in [transfer.json](../checks/transfer.json). This example assumes the frequency law. |
 | EV-ST-025 | [Packet overlap, 2026-12-15](spacetime/EV-ST-025/README.md). Run `python -B checks/packets.py` and `python -B checks/verify.py`. Expect decreasing overlap and increasing point response with lower endpoints 12396, 24691, 77961 at scale one million in [packets.json](../checks/packets.json). Direct cubic product only. |
+| EV-QC-001 | [Shared phase, 2026-12-16](quantum-correlations/EV-QC-001/README.md). Run `python -B checks/phases.py` and `python -B checks/verify.py`. Expect raw score sqrt(2), sign score 2 and standardized score 2 sqrt(2) in [phases.json](../checks/phases.json). Only the first two use outcomes bounded by one. |
 
 ## Reserved domain codes
 

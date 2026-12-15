@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "case": "late",
+      "lag_per_event": [
+        ".23409",
+        ".23411"
+      ],
+      "uniform_arrival_bound": "1.064",
+      "sufficient_index": 5
+    },
+    {
+      "case": "early",
+      "lag_per_event": [
+        "-.0780",
+        "-.0779"
+      ],
+      "uniform_arrival_bound": "1.843",
+      "sufficient_index": 24
+    },
+    {
+      "case": "common",
+      "lag_per_event": [
+        "0",
+        "0"
+      ],
+      "uniform_arrival_bound": "1.843",
+      "sufficient_index": null
+    }
+  ],
+  "max_time_per_angle": 2500,
+  "scope": "Conditional event inequalities only. No preparation or physical calibration."
+}

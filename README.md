@@ -27,6 +27,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Resonant motion with opposing momenta](domains/spacetime/EV-ST-019/README.md) | When zero total axial momentum permits sustained translation on a locked orbit |
 | [A degree-84 coefficient](domains/spacetime/EV-ST-020/README.md) | An exact nonzero response in a seven-variable polynomial calculation |
 | [Backward moments](domains/spacetime/EV-ST-021/README.md) | A second derivation of the same normalized response, with a new finite-field test |
+| [Two event clocks](domains/spacetime/EV-ST-022/README.md) | Conditional cumulative lag of either sign, a zero control and a bound on motion error |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -64,6 +65,8 @@ For [opposing momenta](domains/spacetime/EV-ST-019/README.md), `python -B checks
 For [the degree-84 calculation](domains/spacetime/EV-ST-020/README.md), `python -B checks/paired.py` prints the [two modular certificates](checks/paired.json). These establish nonvanishing for the normalized recurrence. The connection to the original EXCH input requires additional proofs outside this excerpt.
 
 For [the second calculation](domains/spacetime/EV-ST-021/README.md), `python -B checks/moments.py` prints the [moment checks](checks/moments.json). The new code solves for seven momenta and averages test monomials in descending degrees. This is an internal mathematical cross-check.
+
+For [two event clocks](domains/spacetime/EV-ST-022/README.md), `python -B checks/events.py` prints the [conditional timing inequalities](checks/events.json). These separate accumulated lag from position errors under given frequency and signal bounds.
 
 ## Scope
 

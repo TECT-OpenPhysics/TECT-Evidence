@@ -66,3 +66,6 @@ print("PASS: EV-ST-020 paired recurrence matches paired.json")
 if run("moments.py") != json.loads((base/"moments.json").read_bytes()):
     raise SystemExit("Backward moments differ from moments.json")
 print("PASS: EV-ST-021 backward moments match moments.json")
+if run("events.py") != json.loads((base/"events.json").read_bytes()):
+    raise SystemExit("Event inequalities differ from events.json")
+print("PASS: EV-ST-022 event inequalities match events.json")

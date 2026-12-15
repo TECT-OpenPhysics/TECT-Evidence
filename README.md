@@ -25,11 +25,12 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Bounded displacement](domains/spacetime/EV-ST-017/README.md) | When a reflection and a frequency bound prevent even slow accumulation on an invariant graph |
 | [Exact resonant returns](domains/spacetime/EV-ST-018/README.md) | Why time reversal can cancel motion even when spatial reflection gives a different orbit |
 | [Resonant motion with opposing momenta](domains/spacetime/EV-ST-019/README.md) | When zero total axial momentum permits sustained translation on a locked orbit |
+| [A degree-84 coefficient](domains/spacetime/EV-ST-020/README.md) | An exact nonzero response in a seven-variable polynomial calculation |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
 
-With Python 3.12 and SymPy 1.14 in a local environment, run
+With Python 3.12, SymPy 1.14 and NumPy 2.5 in a local environment, run
 
 ```sh
 python -m pip install -r requirements.txt
@@ -58,6 +59,8 @@ For [bounded displacement](domains/spacetime/EV-ST-017/README.md), `python -B ch
 For [resonant returns](domains/spacetime/EV-ST-018/README.md), `python -B checks/resonance.py` prints the [winding and return controls](checks/resonance.json). The model-specific endpoint and correction estimates are assumptions in this excerpt.
 
 For [opposing momenta](domains/spacetime/EV-ST-019/README.md), `python -B checks/counterflow.py` prints the [conditional drift controls](checks/counterflow.json). Existence, response and continuation are hypotheses of the public argument. The unexcited limit requires a separate test.
+
+For [the degree-84 calculation](domains/spacetime/EV-ST-020/README.md), `python -B checks/paired.py` prints the [two modular certificates](checks/paired.json). These establish nonvanishing for the normalized recurrence. The connection to the original EXCH input requires additional proofs outside this excerpt.
 
 ## Scope
 

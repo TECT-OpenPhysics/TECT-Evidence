@@ -60,3 +60,6 @@ print("PASS: EV-ST-018 resonance identities match resonance.json")
 if run("counterflow.py") != json.loads((base/"counterflow.json").read_bytes()):
     raise SystemExit("Conditional drift identities differ from counterflow.json")
 print("PASS: EV-ST-019 conditional drift identities match counterflow.json")
+if run("paired.py") != json.loads((base/"paired.json").read_bytes()):
+    raise SystemExit("Paired recurrence differs from paired.json")
+print("PASS: EV-ST-020 paired recurrence matches paired.json")

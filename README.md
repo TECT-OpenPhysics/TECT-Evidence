@@ -33,6 +33,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Packet overlap](domains/spacetime/EV-ST-025/README.md) | Integrated overlap decreases while a projected point response increases at three spacings |
 | [Quantum correlations](domains/quantum-correlations/EV-QC-001/README.md) | A shared classical phase, bounded product means and a misleading standardized score |
 | [Independent choices](domains/quantum-correlations/EV-QC-002/README.md) | Four matched inputs, two opposite zeros and a projected cubic cross term |
+| [Sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md) | Identical local frequencies and opposite raw product means on the same four fields |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -82,6 +83,8 @@ For [packet overlap](domains/spacetime/EV-ST-025/README.md), `python -B checks/p
 For [quantum correlations](domains/quantum-correlations/EV-QC-001/README.md), `python -B checks/phases.py` prints the [eight-phase calculation](checks/phases.json). The same classical samples give different scores under different outcome conventions.
 
 For [independent choices](domains/quantum-correlations/EV-QC-002/README.md), `python -B checks/choices.py` prints the [four projected pairs](checks/choices.json). The normalized opposite coefficient is 1/8. This check covers the algebra alone.
+
+For [sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md), `python -B checks/sampling.py` prints [three laws on the same inputs](checks/sampling.json). The raw means are 1/2, -1/2 and 0.
 
 ## Scope
 

@@ -1,0 +1,54 @@
+{
+  "order": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "moments": [
+    "2",
+    "241/50"
+  ],
+  "laws": [
+    {
+      "weights": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "raw": "1/2"
+    },
+    {
+      "weights": [
+        "1/8",
+        "3/8",
+        "3/8",
+        "1/8"
+      ],
+      "raw": "-1/2"
+    },
+    {
+      "weights": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "raw": "0"
+    }
+  ],
+  "scope": "Four preparations at fixed readout. No invariant measure or experimental claim."
+}

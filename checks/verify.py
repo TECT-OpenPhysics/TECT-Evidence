@@ -85,3 +85,7 @@ print("PASS: EV-QC-001 phase scores match phases.json")
 if run("choices.py") != json.loads((base/"choices.json").read_bytes()):
     raise SystemExit("Projected centers differ from choices.json")
 print("PASS: EV-QC-002 four settings match choices.json")
+
+if run("sampling.py") != json.loads((base/"sampling.json").read_bytes()):
+    raise SystemExit("Sampling laws differ from sampling.json")
+print("PASS: EV-QC-003 three laws match sampling.json")

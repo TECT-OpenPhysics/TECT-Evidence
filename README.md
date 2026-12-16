@@ -6,6 +6,14 @@ The first series studies this question in finite exchange models. It pairs two g
 
 [Read the two-loop construction](domains/spacetime/EV-ST-001/README.md) · [Follow the energy calculation](domains/spacetime/EV-ST-009/README.md) · [Browse the evidence map](domains/RESEARCH-MAP.md)
 
+## Research scope and boundaries
+
+**TECT Evidence owns independent reproduction, alternative-model comparisons and comparisons with observations.** It records what can discriminate models and what cannot. A result verified within a finite model is not a measured physical effect, and an evidence record does not replace the source theorem.
+
+Related programmes: [TECT](https://github.com/TECT-OpenPhysics/TECT-Preview) (microscopic TECT derivations); [Yang–Mills](https://github.com/TECT-OpenPhysics/Yang-Mills) (independent continuum Yang–Mills); [TECT-YM](https://github.com/TECT-OpenPhysics/TECT-YM) (fixed-spacing Wilson results and the TECT–Wilson bridge).
+
+Keep the source theorem in its owning project. When reusing a result, cite the exact revision and state the conditions under which it applies. A cross-project link is not a proof of transfer.
+
 ## What this project tests
 
 TECT Evidence examines consequences of candidate models, compares alternatives and records observations that could support or contradict them. A mathematical result inside a model has a different role from a measured signal. Every entry identifies its assumptions, limits and evidence level.

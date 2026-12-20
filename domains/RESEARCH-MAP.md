@@ -1,6 +1,6 @@
 # Research map
 
-The published series are **EV-ST · Spacetime** and **EV-QC · Quantum correlations**. These labels identify questions. The first series uses a prescribed torus and a canonical time parameter. The second tests whether classical explanations suffice. The broader EV-QM code remains reserved.
+The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations** and **EV-MA · Mass and inertia**. These labels identify questions. The first series uses a prescribed torus and a canonical time parameter. The second tests whether classical explanations suffice. The third tests the motion of a constrained structure. The broader EV-QM code remains reserved.
 
 | ID | Subject | Grade | Available here |
 |---|---|---|---|
@@ -35,6 +35,7 @@ The published series are **EV-ST · Spacetime** and **EV-QC · Quantum correlati
 | EV-QC-003 | Does a fixed readout determine the joint law? | E1 | [Two laws, identical marginal frequencies](quantum-correlations/EV-QC-003/README.md) |
 | EV-QC-004 | Which CHSH assumptions matter? | E1 | [Trial selection and source bias](quantum-correlations/EV-QC-004/README.md) |
 | EV-QC-005 | Sharp local and unrestricted CHSH ceilings | E1 | [A threshold control with all trials](quantum-correlations/EV-QC-005/README.md) |
+| EV-MA-001 | Mean displacement and initial speed | E1 | [Conditional harmonic calculation](mass/EV-MA-001/README.md) |
 
 ## Source editions and replay
 
@@ -73,13 +74,13 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-QC-003 | [Same four inputs, 2026-12-16](quantum-correlations/EV-QC-003/README.md). Run `python -B checks/sampling.py` and `python -B checks/verify.py`. Expect raw means 1/2, -1/2 and 0 in [sampling.json](../checks/sampling.json). Finite preparations only. |
 | EV-QC-004 | [Eight inputs, 2026-12-16](quantum-correlations/EV-QC-004/README.md). Run `python -B checks/trials.py` and `python -B checks/verify.py`. Expect 1 on complete trials and 4 and 5/2 in the two invalid comparisons in [trials.json](../checks/trials.json). |
 | EV-QC-005 | [Two ceilings, 2026-12-16](quantum-correlations/EV-QC-005/README.md). Run `python -B checks/ceilings.py` and `python -B checks/verify.py`. Expect local extrema -2 and 2, and 4 and -4 with a remote input in [ceilings.json](../checks/ceilings.json). Classical control only. |
+| EV-MA-001 | [Translation readout, 2026-12-20](mass/EV-MA-001/README.md). Run `python -I -B checks/harmonic.py` and `python -B checks/verify.py`. Expect a zero initial rate for the sixth sine and opposite matched rates in [harmonic.json](../checks/harmonic.json). The stationary and drift estimates are assumed. |
 
 ## Reserved domain codes
 
 These codes keep unrelated subjects separate. They designate no active projects or findings.
 
 - EV-GR · Gravity
-- EV-MA · Mass and inertia
 - EV-PT · Phase transitions
 - EV-QM · Quantum phenomena
 - EV-COS · Cosmology

@@ -45,6 +45,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md) | Identical local frequencies and opposite raw product means on the same four fields |
 | [CHSH assumptions](domains/quantum-correlations/EV-QC-004/README.md) | One eight-input example separates complete trials, coincidence selection and source bias |
 | [Sharp CHSH ceilings](domains/quantum-correlations/EV-QC-005/README.md) | Local signs give at most two. A classical cross input can give four with every trial retained. |
+| [Signed inertia and translation](domains/mass/EV-MA-001/README.md) | A nonzero momentum with zero initial pattern velocity and equal momenta with opposite initial rates, under stated assumptions |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -102,6 +103,8 @@ For [sampling at fixed readout](domains/quantum-correlations/EV-QC-003/README.md
 For [trial selection](domains/quantum-correlations/EV-QC-004/README.md), `python -B checks/trials.py` prints [three CHSH tables](checks/trials.json). Only the complete common sample justifies the local bound in this example.
 
 For [sharp ceilings](domains/quantum-correlations/EV-QC-005/README.md), `python -B checks/ceilings.py` prints [local extrema and a cross-input control](checks/ceilings.json). The two cases differ in which settings reach each response.
+
+For [the translation readout](domains/mass/EV-MA-001/README.md), `python -I -B checks/harmonic.py` prints the [harmonic identities](checks/harmonic.json). The stationary solve and dynamical estimates are outside the public check.
 
 ## Scope
 

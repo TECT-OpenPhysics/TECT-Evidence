@@ -1,0 +1,12 @@
+{
+  "angle_row": "a + 3*b - c",
+  "curvature": "1/(V*kappa**2*sigma)",
+  "instantaneous_angle_rate": "-5*epsilon*h2*t - 2*epsilon*h4*t",
+  "matched_rate": "-15*epsilon*g6*t",
+  "momentum_factor": "g2*h2 + 2*g4*h4 + 3*g6*h6",
+  "projection_control": true,
+  "reference": "1",
+  "scope": "Conditional harmonic algebra. No stationary solve or physical calibration.",
+  "sixth_momentum_factor": "3*g6",
+  "sixth_rate": "0"
+}

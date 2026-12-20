@@ -101,3 +101,7 @@ print("PASS: EV-QC-005 CHSH ceilings match ceilings.json")
 if run("window.py") != json.loads((base/"window.json").read_bytes()):
     raise SystemExit("Clock operating intervals differ from window.json")
 print("PASS: EV-ST-026 conditional exit and timing checks match window.json")
+
+if run("harmonic.py") != json.loads((base/"harmonic.json").read_bytes()):
+    raise SystemExit("Translation identities differ from harmonic.json")
+print("PASS EV-MA-001 conditional detector and curvature identities")

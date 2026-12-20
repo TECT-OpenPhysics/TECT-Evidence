@@ -1,0 +1,37 @@
+{
+  "absolute_exit_milli": [
+    299,
+    300
+  ],
+  "complete_returns": 10,
+  "inputs_millionths": [
+    [
+      826693,
+      884160,
+      893747
+    ],
+    [
+      797149,
+      860707,
+      936575
+    ],
+    [
+      683200,
+      711449,
+      857776
+    ]
+  ],
+  "interpolation_and_flow": "193/400000000",
+  "primary_exit_milli": [
+    3367,
+    3368
+  ],
+  "returns_meeting_all_primary_requirements": 0,
+  "scope": "Conditional arithmetic. Response inputs are assumed.",
+  "tick_bound": "1/3574704600000000",
+  "upper_by_spacing": [
+    "283033/312500",
+    "9365761/10000000",
+    "8577771/10000000"
+  ]
+}

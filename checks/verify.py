@@ -97,3 +97,7 @@ print("PASS: EV-QC-004 CHSH trial controls match trials.json")
 if run("ceilings.py") != json.loads((base/"ceilings.json").read_bytes()):
     raise SystemExit("CHSH ceilings differ from ceilings.json")
 print("PASS: EV-QC-005 CHSH ceilings match ceilings.json")
+
+if run("window.py") != json.loads((base/"window.json").read_bytes()):
+    raise SystemExit("Clock operating intervals differ from window.json")
+print("PASS: EV-ST-026 conditional exit and timing checks match window.json")

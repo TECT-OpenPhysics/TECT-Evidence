@@ -109,3 +109,7 @@ print("PASS EV-MA-001 conditional detector and curvature identities")
 if run("cutoffs.py") != json.loads((base/"cutoffs.json").read_bytes()):
     raise SystemExit("Cutoff comparison differs from cutoffs.json")
 print("PASS EV-MA-002 conditional curvature intervals and Fourier count")
+
+if run("fifth.py") != json.loads((base/"fifth.json").read_bytes()):
+    raise SystemExit("Fifth harmonic comparison differs from fifth.json")
+print("PASS EV-MA-003 detector identity, Fourier count and conditional step ratio")

@@ -37,6 +37,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-QC-005 | Sharp local and unrestricted CHSH ceilings | E1 | [A threshold control with all trials](quantum-correlations/EV-QC-005/README.md) |
 | EV-MA-001 | Mean displacement and initial speed | E1 | [Conditional harmonic calculation](mass/EV-MA-001/README.md) |
 | EV-MA-002 | Two finite energy curvatures | E1 | [Conditional comparison](mass/EV-MA-002/README.md) |
+| EV-MA-003 | Fifth harmonic and successive changes | E1 | [Detector and conditional step ratio](mass/EV-MA-003/README.md) |
 
 ## Source editions and replay
 
@@ -77,6 +78,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-QC-005 | [Two ceilings, 2026-12-16](quantum-correlations/EV-QC-005/README.md). Run `python -B checks/ceilings.py` and `python -B checks/verify.py`. Expect local extrema -2 and 2, and 4 and -4 with a remote input in [ceilings.json](../checks/ceilings.json). Classical control only. |
 | EV-MA-001 | [Translation readout, 2026-12-20](mass/EV-MA-001/README.md). Run `python -I -B checks/harmonic.py` and `python -B checks/verify.py`. Expect a zero initial rate for the sixth sine and opposite matched rates in [harmonic.json](../checks/harmonic.json). The stationary and drift estimates are assumed. |
 | EV-MA-002 | [Two cutoffs, 2026-12-21](mass/EV-MA-002/README.md). Run `python -I -B checks/cutoffs.py` and `python -B checks/verify.py`. Expect 14200 real coordinates at K = 4 and a positive curvature change in [cutoffs.json](../checks/cutoffs.json). Three response intervals are inputs. |
+| EV-MA-003 | [Fifth harmonic, 2026-12-22](mass/EV-MA-003/README.md). Run `python -I -B checks/fifth.py` and `python -B checks/verify.py`. Expect 26508 real coordinates, controls 1, 0, −1 and a ratio above one million in [fifth.json](../checks/fifth.json). The three slope intervals are inputs. |
 
 ## Reserved domain codes
 

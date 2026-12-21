@@ -105,3 +105,7 @@ print("PASS: EV-ST-026 conditional exit and timing checks match window.json")
 if run("harmonic.py") != json.loads((base/"harmonic.json").read_bytes()):
     raise SystemExit("Translation identities differ from harmonic.json")
 print("PASS EV-MA-001 conditional detector and curvature identities")
+
+if run("cutoffs.py") != json.loads((base/"cutoffs.json").read_bytes()):
+    raise SystemExit("Cutoff comparison differs from cutoffs.json")
+print("PASS EV-MA-002 conditional curvature intervals and Fourier count")

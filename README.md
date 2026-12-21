@@ -46,6 +46,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [CHSH assumptions](domains/quantum-correlations/EV-QC-004/README.md) | One eight-input example separates complete trials, coincidence selection and source bias |
 | [Sharp CHSH ceilings](domains/quantum-correlations/EV-QC-005/README.md) | Local signs give at most two. A classical cross input can give four with every trial retained. |
 | [Signed inertia and translation](domains/mass/EV-MA-001/README.md) | A nonzero momentum with zero initial pattern velocity and equal momenta with opposite initial rates, under stated assumptions |
+| [Two finite cutoffs](domains/mass/EV-MA-002/README.md) | Both input slopes are negative. The magnitude of the energy curvature drops by about 1.94 parts per billion. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -105,6 +106,8 @@ For [trial selection](domains/quantum-correlations/EV-QC-004/README.md), `python
 For [sharp ceilings](domains/quantum-correlations/EV-QC-005/README.md), `python -B checks/ceilings.py` prints [local extrema and a cross-input control](checks/ceilings.json). The two cases differ in which settings reach each response.
 
 For [the translation readout](domains/mass/EV-MA-001/README.md), `python -I -B checks/harmonic.py` prints the [harmonic identities](checks/harmonic.json). The stationary solve and dynamical estimates are outside the public check.
+
+For [the two cutoffs](domains/mass/EV-MA-002/README.md), `python -I -B checks/cutoffs.py` checks [mode counts and interval arithmetic](checks/cutoffs.json) from stated inputs. The underlying equilibrium and stability tests are outside the public calculation.
 
 ## Scope
 

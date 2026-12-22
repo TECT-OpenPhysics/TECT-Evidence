@@ -113,3 +113,7 @@ print("PASS EV-MA-002 conditional curvature intervals and Fourier count")
 if run("fifth.py") != json.loads((base/"fifth.json").read_bytes()):
     raise SystemExit("Fifth harmonic comparison differs from fifth.json")
 print("PASS EV-MA-003 detector identity, Fourier count and conditional step ratio")
+
+if run("increments.py") != json.loads((base/"increments.json").read_bytes()):
+    raise SystemExit("Paired changes differ from increments.json")
+print("PASS EV-MA-004 step ordering, grid counts and highest pair control")

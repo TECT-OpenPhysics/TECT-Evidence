@@ -48,6 +48,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Signed inertia and translation](domains/mass/EV-MA-001/README.md) | A nonzero momentum with zero initial pattern velocity and equal momenta with opposite initial rates, under stated assumptions |
 | [Two finite cutoffs](domains/mass/EV-MA-002/README.md) | Both input slopes are negative. The magnitude of the energy curvature drops by about 1.94 parts per billion. |
 | [Fifth harmonic](domains/mass/EV-MA-003/README.md) | The next change is more than a million times the previous one, given the three input slopes. The detector gains cross terms. |
+| [Even and odd changes](domains/mass/EV-MA-004/README.md) | The larger change repeats at the next odd cutoff. Both changes shrink compared with their respective predecessors. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -111,6 +112,8 @@ For [the translation readout](domains/mass/EV-MA-001/README.md), `python -I -B c
 For [the two cutoffs](domains/mass/EV-MA-002/README.md), `python -I -B checks/cutoffs.py` checks [mode counts and interval arithmetic](checks/cutoffs.json) from stated inputs. The underlying equilibrium and stability tests are outside the public calculation.
 
 For [the fifth harmonic](domains/mass/EV-MA-003/README.md), `python -I -B checks/fifth.py` derives a detector identity and compares [two changes](checks/fifth.json) using three reported slopes. It does not solve for the profile.
+
+For [the next pair](domains/mass/EV-MA-004/README.md), `python -I -B checks/increments.py` compares [four changes](checks/increments.json) conditional on five slopes and tests a high harmonic in an exact control.
 
 ## Scope
 

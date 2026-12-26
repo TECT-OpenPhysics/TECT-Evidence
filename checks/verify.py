@@ -117,3 +117,7 @@ print("PASS EV-MA-003 detector identity, Fourier count and conditional step rati
 if run("increments.py") != json.loads((base/"increments.json").read_bytes()):
     raise SystemExit("Paired changes differ from increments.json")
 print("PASS EV-MA-004 step ordering, grid counts and highest pair control")
+
+if run("feasible.py") != json.loads((base/"feasible.json").read_bytes()):
+    raise SystemExit("Exact constraint feasibility differs from feasible.json")
+print("PASS EV-MA-005 exact balance and conditional energy excess")

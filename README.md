@@ -49,6 +49,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Two finite cutoffs](domains/mass/EV-MA-002/README.md) | Both input slopes are negative. The magnitude of the energy curvature drops by about 1.94 parts per billion. |
 | [Fifth harmonic](domains/mass/EV-MA-003/README.md) | The next change is more than a million times the previous one, given the three input slopes. The detector gains cross terms. |
 | [Even and odd changes](domains/mass/EV-MA-004/README.md) | The larger change repeats at the next odd cutoff. Both changes shrink compared with their respective predecessors. |
+| [Exact constraint feasibility](domains/mass/EV-MA-005/README.md) | Finite compensated curves preserve four exact invariants; the reported normal bound excludes local descent. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra

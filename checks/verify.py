@@ -121,3 +121,6 @@ print("PASS EV-MA-004 step ordering, grid counts and highest pair control")
 if run("feasible.py") != json.loads((base/"feasible.json").read_bytes()):
     raise SystemExit("Exact constraint feasibility differs from feasible.json")
 print("PASS EV-MA-005 exact balance and conditional energy excess")
+if run("balance.py") != json.loads((base/"balance.json").read_bytes()):
+    raise SystemExit("Minimum compensation differs from balance.json")
+print("PASS EV-MA-006 conditional optimal ratios and crossing")

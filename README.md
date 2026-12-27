@@ -50,6 +50,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Fifth harmonic](domains/mass/EV-MA-003/README.md) | The next change is more than a million times the previous one, given the three input slopes. The detector gains cross terms. |
 | [Even and odd changes](domains/mass/EV-MA-004/README.md) | The larger change repeats at the next odd cutoff. Both changes shrink compared with their respective predecessors. |
 | [Exact constraint feasibility](domains/mass/EV-MA-005/README.md) | Finite compensated curves preserve four exact invariants; the reported normal bound excludes local descent. |
+| [Minimum compensation cost](domains/mass/EV-MA-006/README.md) | The selected directions cost more than they gain through K = 14. Sharing one high mode allows descent at K = 15. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -115,6 +116,8 @@ For [the two cutoffs](domains/mass/EV-MA-002/README.md), `python -I -B checks/cu
 For [the fifth harmonic](domains/mass/EV-MA-003/README.md), `python -I -B checks/fifth.py` derives a detector identity and compares [two changes](checks/fifth.json) using three reported slopes. It does not solve for the profile.
 
 For [the next pair](domains/mass/EV-MA-004/README.md), `python -I -B checks/increments.py` compares [four changes](checks/increments.json) conditional on five slopes and tests a high harmonic in an exact control.
+
+For [minimum compensation](domains/mass/EV-MA-006/README.md), `python -I -B checks/balance.py` calculates [optimal ratios and signs](checks/balance.json) from reported spectral intervals, including the cost of separate compensation.
 
 ## Scope
 

@@ -40,6 +40,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-003 | Fifth harmonic and successive changes | E1 | [Detector and conditional step ratio](mass/EV-MA-003/README.md) |
 | EV-MA-004 | Paired increments | E1 | [Four-step comparison](mass/EV-MA-004/README.md) |
 | EV-MA-005 | Exact balance and local obstruction | E1 | [Constrained feasibility](mass/EV-MA-005/README.md) |
+| EV-MA-006 | [Least cost and sign reversal, 2026-12-28](mass/EV-MA-006/README.md). Run `python -I -B checks/balance.py` and the shared checker. Expect ratios above one at K = 14 and below one at K = 15 in [balance.json](../checks/balance.json), conditional on the spectral intervals. |
 
 ## Source editions and replay
 

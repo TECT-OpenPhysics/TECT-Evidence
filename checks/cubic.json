@@ -1,0 +1,19 @@
+{
+  "axial_modes": 61,
+  "corners": 8,
+  "exact_rate_bounds": [
+    "-4625645677/3015625000",
+    "-313929/250000"
+  ],
+  "offset": [
+    20,
+    -20
+  ],
+  "resonance": [
+    0,
+    1,
+    -1
+  ],
+  "reversed_sign": "positive",
+  "zero_phase": 0
+}

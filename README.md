@@ -52,6 +52,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Exact constraint feasibility](domains/mass/EV-MA-005/README.md) | Finite compensated curves preserve four exact invariants; the reported normal bound excludes local descent. |
 | [Minimum compensation cost](domains/mass/EV-MA-006/README.md) | The selected directions cost more than they gain through K = 14. Sharing one high mode allows descent at K = 15. |
 | [Linearized evolution at K = 15](domains/mass/EV-MA-007/README.md) | The exact-level first variations stay bounded despite energy descent, conditional on the stated finite Hessian bounds. |
+| [Cubic resonance at K = 15](domains/mass/EV-MA-008/README.md) | A phase contribution obstructs cubic conservation of the full linear control. Stability after phase reduction remains open. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -121,6 +122,8 @@ For [the next pair](domains/mass/EV-MA-004/README.md), `python -I -B checks/incr
 For [minimum compensation](domains/mass/EV-MA-006/README.md), `python -I -B checks/balance.py` calculates [optimal ratios and signs](checks/balance.json) from reported spectral intervals, including the cost of separate compensation.
 
 For [linearized evolution](domains/mass/EV-MA-007/README.md), `python -I -B checks/linear.py` counts [all retained coordinates](checks/linear.json) and checks synthetic signs. The interval matrices remain inputs.
+
+For [the phase resonance](domains/mass/EV-MA-008/README.md), `python -I -B checks/cubic.py` reproduces [the sign bounds](checks/cubic.json) from supplied response inequalities.
 
 ## Scope
 

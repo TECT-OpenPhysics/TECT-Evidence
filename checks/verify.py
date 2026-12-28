@@ -128,3 +128,7 @@ print("PASS EV-MA-006 conditional optimal ratios and crossing")
 if run("linear.py") != json.loads((base/"linear.json").read_bytes()):
     raise SystemExit("Linear inventory or algebra differs from linear.json")
 print("PASS EV-MA-007 physical mask inventory and algebra controls")
+
+if run("cubic.py") != json.loads((base/"cubic.json").read_bytes()):
+    raise SystemExit("Cubic projection differs from cubic.json")
+print("PASS EV-MA-008 conditional resonant mean and controls")

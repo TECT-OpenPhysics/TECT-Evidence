@@ -51,6 +51,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Even and odd changes](domains/mass/EV-MA-004/README.md) | The larger change repeats at the next odd cutoff. Both changes shrink compared with their respective predecessors. |
 | [Exact constraint feasibility](domains/mass/EV-MA-005/README.md) | Finite compensated curves preserve four exact invariants; the reported normal bound excludes local descent. |
 | [Minimum compensation cost](domains/mass/EV-MA-006/README.md) | The selected directions cost more than they gain through K = 14. Sharing one high mode allows descent at K = 15. |
+| [Linearized evolution at K = 15](domains/mass/EV-MA-007/README.md) | The exact-level first variations stay bounded despite energy descent, conditional on the stated finite Hessian bounds. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -118,6 +119,8 @@ For [the fifth harmonic](domains/mass/EV-MA-003/README.md), `python -I -B checks
 For [the next pair](domains/mass/EV-MA-004/README.md), `python -I -B checks/increments.py` compares [four changes](checks/increments.json) conditional on five slopes and tests a high harmonic in an exact control.
 
 For [minimum compensation](domains/mass/EV-MA-006/README.md), `python -I -B checks/balance.py` calculates [optimal ratios and signs](checks/balance.json) from reported spectral intervals, including the cost of separate compensation.
+
+For [linearized evolution](domains/mass/EV-MA-007/README.md), `python -I -B checks/linear.py` counts [all retained coordinates](checks/linear.json) and checks synthetic signs. The interval matrices remain inputs.
 
 ## Scope
 

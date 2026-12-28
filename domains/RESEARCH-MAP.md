@@ -40,7 +40,8 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-003 | Fifth harmonic and successive changes | E1 | [Detector and conditional step ratio](mass/EV-MA-003/README.md) |
 | EV-MA-004 | Paired increments | E1 | [Four-step comparison](mass/EV-MA-004/README.md) |
 | EV-MA-005 | Exact balance and local obstruction | E1 | [Constrained feasibility](mass/EV-MA-005/README.md) |
-| EV-MA-006 | [Least cost and sign reversal, 2026-12-28](mass/EV-MA-006/README.md). Run `python -I -B checks/balance.py` and the shared checker. Expect ratios above one at K = 14 and below one at K = 15 in [balance.json](../checks/balance.json), conditional on the spectral intervals. |
+| EV-MA-006 | Optimal compensation and descent | E1 | [Sign reversal at K = 15](mass/EV-MA-006/README.md) |
+| EV-MA-007 | Linearized dynamics | E1 | [Bounded first variations](mass/EV-MA-007/README.md) |
 
 ## Source editions and replay
 
@@ -84,6 +85,8 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-MA-003 | [Fifth harmonic, 2026-12-22](mass/EV-MA-003/README.md). Run `python -I -B checks/fifth.py` and `python -B checks/verify.py`. Expect 26508 real coordinates, controls 1, 0, −1 and a ratio above one million in [fifth.json](../checks/fifth.json). The three slope intervals are inputs. |
 | EV-MA-004 | [Even and odd steps, 2026-12-22](mass/EV-MA-004/README.md). Run `python -I -B checks/increments.py` and `python -B checks/verify.py`. Expect 44432 and 69028 real coordinates, step order 6, 4, 7, 5 and control −3 versus 0 in [increments.json](../checks/increments.json). Five response intervals are inputs. |
 | EV-MA-005 | [Exact constraint balance, 2026-12-27](mass/EV-MA-005/README.md). Run `python -I -B checks/feasible.py` and the shared checker. The reported finite normal bound excludes local descent; exact algebra and [expected values](../checks/feasible.json) are conditional on the prior certificate. |
+| EV-MA-006 | [Least cost and sign reversal, 2026-12-28](mass/EV-MA-006/README.md). Run `python -I -B checks/balance.py` and the shared checker. Expect ratios above one at K = 14 and below one at K = 15 in [balance.json](../checks/balance.json), conditional on the spectral intervals. |
+| EV-MA-007 | [Linearized evolution, 2026-12-29](mass/EV-MA-007/README.md). Run `python -I -B checks/linear.py` and `python -B checks/verify.py`. Expect 632708 coordinates, 8384 transverse blocks and discriminants 12 and −4 in [linear.json](../checks/linear.json). Matrix bounds are inputs. |
 
 ## Reserved domain codes
 

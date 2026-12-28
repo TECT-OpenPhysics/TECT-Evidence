@@ -124,3 +124,7 @@ print("PASS EV-MA-005 exact balance and conditional energy excess")
 if run("balance.py") != json.loads((base/"balance.json").read_bytes()):
     raise SystemExit("Minimum compensation differs from balance.json")
 print("PASS EV-MA-006 conditional optimal ratios and crossing")
+
+if run("linear.py") != json.loads((base/"linear.json").read_bytes()):
+    raise SystemExit("Linear inventory or algebra differs from linear.json")
+print("PASS EV-MA-007 physical mask inventory and algebra controls")

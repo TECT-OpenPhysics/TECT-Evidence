@@ -55,6 +55,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Cubic resonance at K = 15](domains/mass/EV-MA-008/README.md) | A phase contribution obstructs cubic conservation of the full linear control. Stability after phase reduction remains open. |
 | [Reduced shape at K = 15](domains/mass/EV-MA-009/README.md) | With phase and translation removed, a cubic correction exists conditional on the stated signed frequency bound. |
 | [Quartic correction at K = 15](domains/mass/EV-MA-010/README.md) | Conditional inverse-cube time bound for reduced shape with the same quadratic part and all four levels fixed. |
+| [Comparing the two time bounds](domains/mass/EV-MA-011/README.md) | At the same tolerance, the quartic guarantee is longer only below a certified crossing. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -130,6 +131,8 @@ For [the phase resonance](domains/mass/EV-MA-008/README.md), `python -I -B check
 For [reduced shape](domains/mass/EV-MA-009/README.md), `python -I -B checks/shape.py` checks [offset counts and synthetic divisions](checks/shape.json). The spectral separation is an input.
 
 For [the quartic correction](domains/mass/EV-MA-010/README.md), `python -I -B checks/quartic.py` checks [pair counts and cancellation controls](checks/quartic.json). The frequency enclosures are inputs.
+
+For [the common tolerance](domains/mass/EV-MA-011/README.md), `python -I -B checks/lifetimes.py` reproduces [majorants and two crossing tests](checks/lifetimes.json) from stated inputs.
 
 ## Scope
 

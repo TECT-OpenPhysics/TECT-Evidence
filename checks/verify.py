@@ -152,3 +152,7 @@ print("PASS EV-MA-012 conditional coupling signs and improved time ratio")
 if run("tracking.py") != json.loads((base/"tracking.json").read_bytes()):
     raise SystemExit("Texture tracking differs from tracking.json")
 print("PASS EV-MA-013 conditional separation and lifted position bounds")
+
+if run("triads.py") != json.loads((base/"triads.json").read_bytes()):
+    raise SystemExit("Cubic axial comparison differs from triads.json")
+print("PASS EV-MA-014 offset geometry, conditional cubic gaps and nonlinear bounds")

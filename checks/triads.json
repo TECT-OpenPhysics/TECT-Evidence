@@ -1,0 +1,40 @@
+{
+  "constants": {
+    "angular_tail": "4e23",
+    "forcing": "1.064e25",
+    "graph": 2312,
+    "length_per_initial_norm": [
+      10,
+      13,
+      8810000000
+    ],
+    "primitive": "1.34e36",
+    "rate": "2.33e42",
+    "shape_tail": "1.48e13",
+    "tau": "1.68e-56"
+  },
+  "geometry": {
+    "classes": [
+      78926,
+      287,
+      1
+    ],
+    "labels": 560,
+    "offsets": 4193,
+    "sectors": 1267424,
+    "unordered": [
+      1653416,
+      2096,
+      1
+    ],
+    "volumes": [
+      292159868320,
+      292151625621
+    ]
+  },
+  "rejections": 4,
+  "slacks": [
+    1058426400,
+    2212847065
+  ]
+}

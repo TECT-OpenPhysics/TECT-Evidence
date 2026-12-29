@@ -48,6 +48,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-011 | Two finite shape guarantees | E1 | [Certified crossing at the same tolerance](mass/EV-MA-011/README.md) |
 | EV-MA-012 | Closest quartic couplings | E1 | [Improved guarantee across the common range](mass/EV-MA-012/README.md) |
 | EV-MA-013 | Axial texture tracking | E1 | [Zero mean at second order](mass/EV-MA-013/README.md) |
+| EV-MA-014 | Cubic axial motion | E1 | [No resonant cubic drift](mass/EV-MA-014/README.md) |
 
 ## Source editions and replay
 
@@ -99,6 +100,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-MA-011 | [Time bounds, 2026-12-29](mass/EV-MA-011/README.md). Run `python -I -B checks/lifetimes.py` and `python -B checks/verify.py`. Expect crossing integers 3254964278526 and 3254964278527 in [lifetimes.json](../checks/lifetimes.json). The matrix bounds and separation inputs are assumed. |
 | EV-MA-012 | [Signed bands, 2026-12-29](mass/EV-MA-012/README.md). Run `python -I -B checks/bands.py` and `python -B checks/verify.py`. Expect ratio infimum 3115/219 in [bands.json](../checks/bands.json). Coupling intervals and band sums are inputs. |
 | EV-MA-013 | [Axial position, 2026-12-29](mass/EV-MA-013/README.md). Run `python -I -B checks/tracking.py` and `python -B checks/verify.py`. Expect 3022071 pairs and 229677396 forced comparisons in [tracking.json](../checks/tracking.json). Global coverage and the profile are assumed. |
+| EV-MA-014 | [Cubic axial motion, 2026-12-30](mass/EV-MA-014/README.md). Run `python -I -B checks/triads.py` and `python -B checks/verify.py`. Expect 79,214 offset classes and slacks 1058426400 and 2212847065 in [triads.json](../checks/triads.json). Global minimality and profile bounds are inputs. |
 
 ## Reserved domain codes
 

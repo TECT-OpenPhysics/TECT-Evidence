@@ -58,6 +58,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Comparing the two time bounds](domains/mass/EV-MA-011/README.md) | At the same tolerance, the quartic guarantee is longer only below a certified crossing. |
 | [Resolving the closest couplings](domains/mass/EV-MA-012/README.md) | Tighter bounds give the quartic guarantee the advantage on the entire original entry interval. |
 | [Axial position from the density](domains/mass/EV-MA-013/README.md) | An instantaneous quadratic signal can have zero long-time coefficient average. |
+| [Cubic axial motion](domains/mass/EV-MA-014/README.md) | No cubic drift resonance survives at the four fixed levels. The lifted displacement stays proportional to the initial size on a finite window. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -139,6 +140,8 @@ For [the common tolerance](domains/mass/EV-MA-011/README.md), `python -I -B chec
 For [the improved comparison](domains/mass/EV-MA-012/README.md), `python -I -B checks/bands.py` checks [five interval budgets and the uniform ratio](checks/bands.json) from stated inputs.
 
 For [axial position](domains/mass/EV-MA-013/README.md), `python -I -B checks/tracking.py` checks [representative separations and finite displacement bounds](checks/tracking.json) from stated inputs.
+
+For [cubic axial motion](domains/mass/EV-MA-014/README.md), `python -I -B checks/triads.py` reconstructs [offset counts, representative gaps and the displacement budget](checks/triads.json) from stated inputs.
 
 ## Scope
 

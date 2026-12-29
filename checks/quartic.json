@@ -1,0 +1,16 @@
+{
+  "controls": {
+    "parity_tests": 256,
+    "resonant_pair": 0,
+    "touching_separated": false
+  },
+  "inventory": {
+    "groups": 1283,
+    "insertions": 1638148820,
+    "nonzero_pair_weight": 32722,
+    "offsets": 4193,
+    "oriented_labels": 560,
+    "pairs": 712147,
+    "queries": 29478902728
+  }
+}

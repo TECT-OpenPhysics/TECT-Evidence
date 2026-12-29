@@ -44,6 +44,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-007 | Linearized dynamics | E1 | [Bounded first variations](mass/EV-MA-007/README.md) |
 | EV-MA-008 | Cubic phase resonance | E1 | [Nonzero periodic mean](mass/EV-MA-008/README.md) |
 | EV-MA-009 | Reduced cubic control | E1 | [Finite-time shape estimate](mass/EV-MA-009/README.md) |
+| EV-MA-010 | Reduced quartic control | E1 | [Conditional inverse-cube estimate](mass/EV-MA-010/README.md) |
 
 ## Source editions and replay
 
@@ -91,6 +92,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-MA-007 | [Linearized evolution, 2026-12-29](mass/EV-MA-007/README.md). Run `python -I -B checks/linear.py` and `python -B checks/verify.py`. Expect 632708 coordinates, 8384 transverse blocks and discriminants 12 and −4 in [linear.json](../checks/linear.json). Matrix bounds are inputs. |
 | EV-MA-008 | [Cubic rate, 2026-12-29](mass/EV-MA-008/README.md). Run `python -I -B checks/cubic.py` and `python -B checks/verify.py`. Expect eight corners, zero for no phase and negative bounds at positive unit phase in [cubic.json](../checks/cubic.json). The response bounds are inputs. |
 | EV-MA-009 | [Shape estimate, 2026-12-29](mass/EV-MA-009/README.md). Run `python -I -B checks/shape.py` and `python -B checks/verify.py`. Expect 5647 triple classes, 90352 sector tests and a synthetic correction of 1/50 in [shape.json](../checks/shape.json). Signed separation is an input. |
+| EV-MA-010 | [Quartic estimate, 2026-12-29](mass/EV-MA-010/README.md). Run `python -I -B checks/quartic.py` and `python -B checks/verify.py`. Expect 1283 groups, 712147 pair signatures and zero for the resonant pair in [quartic.json](../checks/quartic.json). The spectral bound is an input. |
 
 ## Reserved domain codes
 

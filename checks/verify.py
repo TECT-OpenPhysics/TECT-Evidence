@@ -136,3 +136,7 @@ print("PASS EV-MA-008 conditional resonant mean and controls")
 if run("shape.py") != json.loads((base/"shape.json").read_bytes()):
     raise SystemExit("Shape selection differs from shape.json")
 print("PASS EV-MA-009 transverse selection and cubic controls")
+
+if run("quartic.py") != json.loads((base/"quartic.json").read_bytes()):
+    raise SystemExit("Quartic controls differ from quartic.json")
+print("PASS EV-MA-010 quartic inventory and bracket controls")

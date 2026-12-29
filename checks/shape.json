@@ -1,0 +1,16 @@
+{
+  "controls": {
+    "exact_zero_excluded": false,
+    "synthetic_correction": "1/50",
+    "touching_excluded": false
+  },
+  "counts": {
+    "classes": 287,
+    "compressed": 5647,
+    "nonadditive": 78800,
+    "nonzero_weights": 40,
+    "sector_tests": 90352,
+    "signed_offsets": 4192,
+    "with_active_leg": 78998
+  }
+}

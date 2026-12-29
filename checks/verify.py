@@ -144,3 +144,7 @@ print("PASS EV-MA-010 quartic inventory and bracket controls")
 if run("lifetimes.py") != json.loads((base/"lifetimes.json").read_bytes()):
     raise SystemExit("Time bounds differ from lifetimes.json")
 print("PASS EV-MA-011 conditional time comparison and crossings")
+
+if run("bands.py") != json.loads((base/"bands.json").read_bytes()):
+    raise SystemExit("Band comparison differs from bands.json")
+print("PASS EV-MA-012 conditional coupling signs and improved time ratio")

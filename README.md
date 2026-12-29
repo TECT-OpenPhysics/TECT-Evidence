@@ -56,6 +56,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Reduced shape at K = 15](domains/mass/EV-MA-009/README.md) | With phase and translation removed, a cubic correction exists conditional on the stated signed frequency bound. |
 | [Quartic correction at K = 15](domains/mass/EV-MA-010/README.md) | Conditional inverse-cube time bound for reduced shape with the same quadratic part and all four levels fixed. |
 | [Comparing the two time bounds](domains/mass/EV-MA-011/README.md) | At the same tolerance, the quartic guarantee is longer only below a certified crossing. |
+| [Resolving the closest couplings](domains/mass/EV-MA-012/README.md) | Tighter bounds give the quartic guarantee the advantage on the entire original entry interval. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -133,6 +134,8 @@ For [reduced shape](domains/mass/EV-MA-009/README.md), `python -I -B checks/shap
 For [the quartic correction](domains/mass/EV-MA-010/README.md), `python -I -B checks/quartic.py` checks [pair counts and cancellation controls](checks/quartic.json). The frequency enclosures are inputs.
 
 For [the common tolerance](domains/mass/EV-MA-011/README.md), `python -I -B checks/lifetimes.py` reproduces [majorants and two crossing tests](checks/lifetimes.json) from stated inputs.
+
+For [the improved comparison](domains/mass/EV-MA-012/README.md), `python -I -B checks/bands.py` checks [five interval budgets and the uniform ratio](checks/bands.json) from stated inputs.
 
 ## Scope
 

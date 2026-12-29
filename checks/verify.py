@@ -148,3 +148,7 @@ print("PASS EV-MA-011 conditional time comparison and crossings")
 if run("bands.py") != json.loads((base/"bands.json").read_bytes()):
     raise SystemExit("Band comparison differs from bands.json")
 print("PASS EV-MA-012 conditional coupling signs and improved time ratio")
+
+if run("tracking.py") != json.loads((base/"tracking.json").read_bytes()):
+    raise SystemExit("Texture tracking differs from tracking.json")
+print("PASS EV-MA-013 conditional separation and lifted position bounds")

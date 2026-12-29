@@ -57,6 +57,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Quartic correction at K = 15](domains/mass/EV-MA-010/README.md) | Conditional inverse-cube time bound for reduced shape with the same quadratic part and all four levels fixed. |
 | [Comparing the two time bounds](domains/mass/EV-MA-011/README.md) | At the same tolerance, the quartic guarantee is longer only below a certified crossing. |
 | [Resolving the closest couplings](domains/mass/EV-MA-012/README.md) | Tighter bounds give the quartic guarantee the advantage on the entire original entry interval. |
+| [Axial position from the density](domains/mass/EV-MA-013/README.md) | An instantaneous quadratic signal can have zero long-time coefficient average. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -136,6 +137,8 @@ For [the quartic correction](domains/mass/EV-MA-010/README.md), `python -I -B ch
 For [the common tolerance](domains/mass/EV-MA-011/README.md), `python -I -B checks/lifetimes.py` reproduces [majorants and two crossing tests](checks/lifetimes.json) from stated inputs.
 
 For [the improved comparison](domains/mass/EV-MA-012/README.md), `python -I -B checks/bands.py` checks [five interval budgets and the uniform ratio](checks/bands.json) from stated inputs.
+
+For [axial position](domains/mass/EV-MA-013/README.md), `python -I -B checks/tracking.py` checks [representative separations and finite displacement bounds](checks/tracking.json) from stated inputs.
 
 ## Scope
 

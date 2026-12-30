@@ -60,6 +60,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Axial position from the density](domains/mass/EV-MA-013/README.md) | An instantaneous quadratic signal can have zero long-time coefficient average. |
 | [Cubic axial motion](domains/mass/EV-MA-014/README.md) | No cubic drift resonance survives at the four fixed levels. The lifted displacement stays proportional to the initial size on a finite window. |
 | [Quartic axial resonance](domains/mass/EV-MA-015/README.md) | No resonant quartic term survives the two earlier corrections, including on the transverse momentum cone. |
+| [Ordinary fourth mean](domains/mass/EV-MA-016/README.md) | An exact-level family has opposite subsequential limits before angular correction. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -145,6 +146,8 @@ For [axial position](domains/mass/EV-MA-013/README.md), `python -I -B checks/tra
 For [cubic axial motion](domains/mass/EV-MA-014/README.md), `python -I -B checks/triads.py` reconstructs [offset counts, representative gaps and the displacement budget](checks/triads.json) from stated inputs.
 
 For [quartic axial motion](domains/mass/EV-MA-015/README.md), `python -I -B checks/quartets.py` checks [coverage, representative intervals and the finite window](checks/quartets.json) from stated inputs.
+
+For the [ordinary angular mean](domains/mass/EV-MA-016/README.md), `python -I -B checks/endpoint.py` tests the [source algebra and interval signs](checks/endpoint.json) using supplied projections.
 
 ## Scope
 

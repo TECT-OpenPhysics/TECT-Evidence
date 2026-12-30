@@ -1,0 +1,23 @@
+{
+  "linear_denominator": 1000000000,
+  "omega": [
+    786874836,
+    786874838
+  ],
+  "quarter_turn": "negative",
+  "scalar": [
+    67339612895,
+    67339612899
+  ],
+  "shift": [
+    67339612896,
+    67339612898
+  ],
+  "sine": [
+    -236486484876615504,
+    -236486350190366016
+  ],
+  "sine_denominator": 1000000000000000000,
+  "terms": 27,
+  "three_quarter_turn": "positive"
+}

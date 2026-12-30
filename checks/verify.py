@@ -160,3 +160,7 @@ print("PASS EV-MA-014 offset geometry, conditional cubic gaps and nonlinear boun
 if run("quartets.py") != json.loads((base/"quartets.json").read_bytes()):
     raise SystemExit("Quartic angular comparison differs from quartets.json")
 print("PASS EV-MA-015 quartic sectors, conditional slacks and angular bounds")
+
+if run("endpoint.py") != json.loads((base/"endpoint.json").read_bytes()):
+    raise SystemExit("Ordinary angular mean differs from endpoint.json")
+print("PASS EV-MA-016 formal cubic forces and conditional endpoint limits")

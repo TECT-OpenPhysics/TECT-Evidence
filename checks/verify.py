@@ -156,3 +156,7 @@ print("PASS EV-MA-013 conditional separation and lifted position bounds")
 if run("triads.py") != json.loads((base/"triads.json").read_bytes()):
     raise SystemExit("Cubic axial comparison differs from triads.json")
 print("PASS EV-MA-014 offset geometry, conditional cubic gaps and nonlinear bounds")
+
+if run("quartets.py") != json.loads((base/"quartets.json").read_bytes()):
+    raise SystemExit("Quartic angular comparison differs from quartets.json")
+print("PASS EV-MA-015 quartic sectors, conditional slacks and angular bounds")

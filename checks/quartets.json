@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "edges": 125,
+    "omissions": 4,
+    "scalar": "1358"
+  },
+  "constants": {
+    "angle_length": "4.93e29",
+    "chart_tail": "4e35",
+    "forcing": "1.11e42",
+    "graph": 196520,
+    "primitive": "2.12e62",
+    "rate": "2.33e68",
+    "shape_tail": "1.74e23"
+  },
+  "floor": 8,
+  "geometry": {
+    "bins": 289,
+    "labels": 560,
+    "left": 39131195,
+    "loose_pairs": [
+      1677,
+      78744
+    ],
+    "loose_products": 63247021949611806,
+    "offsets": 4193,
+    "order": 1081,
+    "order_counts": {
+      "left": 3682937806,
+      "pairs": 85666,
+      "products": 25630574673429862,
+      "right": 3678091872
+    },
+    "reservoir": 3,
+    "right": 6465125370,
+    "scalar_cases": 23969
+  },
+  "grid": 1000000000000000000,
+  "products": 88877596623041668,
+  "rejected": 4,
+  "slacks": [
+    8,
+    18
+  ]
+}

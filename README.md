@@ -61,6 +61,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Cubic axial motion](domains/mass/EV-MA-014/README.md) | No cubic drift resonance survives at the four fixed levels. The lifted displacement stays proportional to the initial size on a finite window. |
 | [Quartic axial resonance](domains/mass/EV-MA-015/README.md) | No resonant quartic term survives the two earlier corrections, including on the transverse momentum cone. |
 | [Ordinary fourth mean](domains/mass/EV-MA-016/README.md) | An exact-level family has opposite subsequential limits before angular correction. |
+| [Actual angular motion](domains/mass/EV-MA-017/README.md) | The two earlier shifts give a uniform fourth-order angle error on inverse-square times for one packet. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -148,6 +149,8 @@ For [cubic axial motion](domains/mass/EV-MA-014/README.md), `python -I -B checks
 For [quartic axial motion](domains/mass/EV-MA-015/README.md), `python -I -B checks/quartets.py` checks [coverage, representative intervals and the finite window](checks/quartets.json) from stated inputs.
 
 For the [ordinary angular mean](domains/mass/EV-MA-016/README.md), `python -I -B checks/endpoint.py` tests the [source algebra and interval signs](checks/endpoint.json) using supplied projections.
+
+For [actual angular motion](domains/mass/EV-MA-017/README.md), `python -I -B checks/phase_window.py` checks [phase indices and the error budget](checks/phase_window.json) using supplied bounds.
 
 ## Scope
 

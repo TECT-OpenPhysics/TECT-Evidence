@@ -164,3 +164,7 @@ print("PASS EV-MA-015 quartic sectors, conditional slacks and angular bounds")
 if run("endpoint.py") != json.loads((base/"endpoint.json").read_bytes()):
     raise SystemExit("Ordinary angular mean differs from endpoint.json")
 print("PASS EV-MA-016 formal cubic forces and conditional endpoint limits")
+
+if run("phase_window.py") != json.loads((base/"phase_window.json").read_bytes()):
+    raise SystemExit("Phase comparison differs from phase_window.json")
+print("PASS EV-MA-017 harmonic labels, uniform budget and return contrast")

@@ -51,6 +51,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-014 | Cubic axial motion | E1 | [No resonant cubic drift](mass/EV-MA-014/README.md) |
 | EV-MA-015 | Quartic axial motion | E1 | [No resonant quartic drift](mass/EV-MA-015/README.md) |
 | EV-MA-016 | Ordinary fourth mean | E1 | [Two distinct limits](mass/EV-MA-016/README.md) |
+| EV-MA-017 | Uniform phase approximation | E1 | [Bounded phase change on inverse-square times](mass/EV-MA-017/README.md) |
 
 ## Source editions and replay
 
@@ -105,6 +106,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-MA-014 | [Cubic axial motion, 2026-12-30](mass/EV-MA-014/README.md). Run `python -I -B checks/triads.py` and `python -B checks/verify.py`. Expect 79,214 offset classes and slacks 1058426400 and 2212847065 in [triads.json](../checks/triads.json). Global minimality and profile bounds are inputs. |
 | EV-MA-015 | [Quartic axial motion, 2026-12-30](mass/EV-MA-015/README.md). Run `python -I -B checks/quartets.py` and `python -B checks/verify.py`. Expect 289 offset groups and slacks 8 and 18 in [quartets.json](../checks/quartets.json). Global spectral bounds are inputs. |
 | EV-MA-016 | [Ordinary fourth mean, 2026-12-30](mass/EV-MA-016/README.md). Run `python -I -B checks/endpoint.py` and `python -B checks/verify.py`. Expect 27 terms and opposite quarter-turn signs in [endpoint.json](../checks/endpoint.json). The projection intervals and spectral isolation are inputs. |
+| EV-MA-017 | [Actual angle, 2026-12-30](mass/EV-MA-017/README.md). Run `python -I -B checks/phase_window.py` and `python -B checks/verify.py`. Expect only two quartic angular labels and a return contrast above 0.007 times squared amplitude in [phase_window.json](../checks/phase_window.json). Local gaps and projections are inputs. |
 
 ## Reserved domain codes
 

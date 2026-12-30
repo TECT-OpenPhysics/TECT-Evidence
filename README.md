@@ -64,6 +64,7 @@ TECT Evidence examines consequences of candidate models, compares alternatives a
 | [Actual angular motion](domains/mass/EV-MA-017/README.md) | The two earlier shifts give a uniform fourth-order angle error on inverse-square times for one packet. |
 | [Structural density position](domains/mass/EV-MA-018/README.md) | For the same packet the second harmonic retains the phase with a larger leading amplitude than the chart angle. |
 | [Whole density fit](domains/mass/EV-MA-019/README.md) | The best axial translation captures about 65.06% of the leading oscillatory squared norm. A static deformation also remains. |
+| [Direct half-period fit](domains/mass/EV-MA-020/README.md) | The common static term cancels at leading order. A shape change remains away from nodes and the pair centered at zero matches exactly. |
 | [Method and evidence levels](METHOD.md) | How to read each status and what would count as stronger evidence |
 
 ## Reproduce the public algebra
@@ -155,6 +156,7 @@ For the [ordinary angular mean](domains/mass/EV-MA-016/README.md), `python -I -B
 For [actual angular motion](domains/mass/EV-MA-017/README.md), `python -I -B checks/phase_window.py` checks [phase indices and the error budget](checks/phase_window.json) using supplied bounds.
 For [the density position](domains/mass/EV-MA-018/README.md), `python -I -B checks/harmonic18.py` checks [translation, deformation and uniform error arithmetic](checks/harmonic18.json) with supplied coefficients.
 For [the whole density fit](domains/mass/EV-MA-019/README.md), `python -I -B checks/fit19.py` checks [translation controls and residual bounds](checks/fit19.json) conditional on four enclosures.
+For [the direct half-period fit](domains/mass/EV-MA-020/README.md), `python -I -B checks/pair20.py` checks [conditional error bounds and moving-reference controls](checks/pair20.json).
 
 ## Scope
 

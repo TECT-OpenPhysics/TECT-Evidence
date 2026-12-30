@@ -54,6 +54,7 @@ The published series are **EV-ST · Spacetime**, **EV-QC · Quantum correlations
 | EV-MA-017 | Uniform phase approximation | E1 | [Bounded phase change on inverse-square times](mass/EV-MA-017/README.md) |
 | EV-MA-018 | Structural density position | E1 | [Effect of deformation on the second harmonic](mass/EV-MA-018/README.md) |
 | EV-MA-019 | Whole density fit | E1 | [Least-squares position and deformation](mass/EV-MA-019/README.md) |
+| EV-MA-020 | Direct half-period fit | E1 | [Relative motion and shape at opposite phases](mass/EV-MA-020/README.md) |
 
 ## Source editions and replay
 
@@ -111,6 +112,7 @@ EV-ST-001 through EV-ST-009 link to sources from the [original nine-record editi
 | EV-MA-017 | [Actual angle, 2026-12-30](mass/EV-MA-017/README.md). Run `python -I -B checks/phase_window.py` and `python -B checks/verify.py`. Expect only two quartic angular labels and a return contrast above 0.007 times squared amplitude in [phase_window.json](../checks/phase_window.json). Local gaps and projections are inputs. |
 | EV-MA-018 | [Density position, 2026-12-30](mass/EV-MA-018/README.md). Run `python -I -B checks/harmonic18.py` and `python -B checks/verify.py`. Expect controls 0, 1, 2, 0 and a gain between 41.10923 and 41.10924 in [harmonic18.json](../checks/harmonic18.json). Two response intervals and spectral bounds are inputs. |
 | EV-MA-019 | [Whole density fit, 2026-12-30](mass/EV-MA-019/README.md). Run `python -I -B checks/fit19.py` and `python -B checks/verify.py`. Expect a positive coefficient between 0.04082158 and 0.04082159 and a nonzero residual in [fit19.json](../checks/fit19.json). Four moment bounds and earlier estimates are inputs. |
+| EV-MA-020 | [Opposite phases, 2026-12-30](mass/EV-MA-020/README.md). Run `python -I -B checks/pair20.py` and `python -B checks/verify.py`. Expect a negative crest shift and a positive subtraction defect in [pair20.json](../checks/pair20.json). Earlier moment and field bounds are inputs. |
 
 ## Reserved domain codes
 

@@ -168,3 +168,7 @@ print("PASS EV-MA-016 formal cubic forces and conditional endpoint limits")
 if run("phase_window.py") != json.loads((base/"phase_window.json").read_bytes()):
     raise SystemExit("Phase comparison differs from phase_window.json")
 print("PASS EV-MA-017 harmonic labels, uniform budget and return contrast")
+
+if run("harmonic18.py") != json.loads((base/"harmonic18.json").read_bytes()):
+    raise SystemExit("Density check differs from harmonic18.json")
+print("PASS EV-MA-018 density controls, axial harmonics and error bounds")

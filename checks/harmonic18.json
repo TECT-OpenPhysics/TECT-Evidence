@@ -1,0 +1,49 @@
+{
+  "angular_displacement_below": "-0.288 s^2 at selected returns",
+  "chart_pico": [
+    3511847644,
+    3511847645
+  ],
+  "controls": [
+    0,
+    1,
+    2,
+    0
+  ],
+  "deformation_nano": [
+    140857508,
+    140857509
+  ],
+  "density_1e11": [
+    14436935651,
+    14436935652
+  ],
+  "gain_1e5": [
+    4110923,
+    4110924
+  ],
+  "labels": [
+    [
+      -2,
+      "even"
+    ],
+    [
+      -1,
+      "odd"
+    ],
+    [
+      0,
+      "even"
+    ],
+    [
+      1,
+      "odd"
+    ],
+    [
+      2,
+      "even"
+    ]
+  ],
+  "relative_to_s_squared": "error <= 1e-32",
+  "status": "conditional arithmetic"
+}

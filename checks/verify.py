@@ -172,3 +172,7 @@ print("PASS EV-MA-017 harmonic labels, uniform budget and return contrast")
 if run("harmonic18.py") != json.loads((base/"harmonic18.json").read_bytes()):
     raise SystemExit("Density check differs from harmonic18.json")
 print("PASS EV-MA-018 density controls, axial harmonics and error bounds")
+
+if run("fit19.py") != json.loads((base/"fit19.json").read_bytes()):
+    raise SystemExit("Translation fit differs from fit19.json")
+print("PASS EV-MA-019 translation controls, projection and uniform residual budget")
